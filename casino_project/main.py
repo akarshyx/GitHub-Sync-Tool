@@ -7930,6 +7930,7 @@ def _build_game_menu_text():
         ("🏀", "Basketball", "/bask"),
         ("🪙", "Coinflip", "/coin"),
         ("🎰", "Slot machine", "/slots"),
+        ("🎰", "Emoji Slots", "/emojislot"),
         ("🎡", "Roulette", "/roulette"),
         ("🃏", "Blackjack", "/blackjack"),
         ("💣", "Mines", "/mines"),
@@ -32900,6 +32901,7 @@ async def set_commands(app):
         BotCommand("mines",        "💣 Minesweeper"),
         BotCommand("tower",        "🗼 Tower climb"),
         BotCommand("slots",        "🎰 Slot machine"),
+         BotCommand("emojislot",    "🎰 Emoji Slots"),
         BotCommand("claw",         "🕹 Claw machine"),
         BotCommand("darts",        "🎯 Darts"),
         BotCommand("soccer",       "⚽ Soccer"),
@@ -35215,6 +35217,282 @@ async def slots_command(update: Update, context: ContextTypes.DEFAULT_TYPE) -> N
 
     except (ValueError, IndexError):
         await update.message.reply_text("❌ Invalid format. Use: /slots [amount]")
+
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Emoji Slots — the chat-friendly three-reel game shown in the Rollers reference
+# ─────────────────────────────────────────────────────────────────────────────
+EMOJI_SLOTS_SYMBOLS = ("7️⃣", "🍸", "🍋", "🍇")
+EMOJI_SLOTS_MIN_BET = 1.0
+EMOJI_SLOTS_QUICK_BETS = (1.0, 5.0, 10.0, 25.0, 50.0)
+
+
+def _emoji_slots_bet_keyboard(user_id: str, user_currency: str) -> InlineKeyboardMarkup:
+    """Build quick-bet buttons using the same currency display as the casino."""
+    rows = []
+    buttons = []
+    for amount_usd in EMOJI_SLOTS_QUICK_BETS:
+        label = format_balance_in_currency(amount_usd, user_currency)
+        buttons.append(InlineKeyboardButton(
+            f"🎰 {label}",
+            callback_data=f"eslots_bet:{user_id}:{int(round(amount_usd * 100))}",
+        ))
+        if len(buttons) == 2:
+            rows.append(buttons)
+            buttons = []
+    if buttons:
+        rows.append(buttons)
+    rows.append([
+        InlineKeyboardButton(
+            "💵 Real balance",
+            callback_data=f"eslots_balance:{user_id}",
+        ),
+    ])
+    rows.append([
+        InlineKeyboardButton("⬅️ Back", callback_data="back_to_lobby"),
+    ])
+    return InlineKeyboardMarkup(rows)
+
+
+def _emoji_slots_result_keyboard(user_id: str, bet_amount_usd: float) -> InlineKeyboardMarkup:
+    """Buttons shown after a spin; all actions remain scoped to the player."""
+    cents = int(round(bet_amount_usd * 100))
+    return InlineKeyboardMarkup([
+        [InlineKeyboardButton(
+            "🎰 Play again",
+            callback_data=f"eslots_again:{user_id}:{cents}",
+        )],
+        [InlineKeyboardButton(
+            "📝 Change bet",
+            callback_data=f"eslots_change:{user_id}",
+        )],
+        [InlineKeyboardButton("⬅️ Back", callback_data="back_to_lobby")],
+    ])
+
+
+def _emoji_slots_rules_text(user_id: str, user_currency: str) -> str:
+    """Rules and betting prompt, intentionally matching the reference layout."""
+    balance = get_user_balance(user_id)
+    return (
+        "🎰 <b>EMOJI SLOTS</b>\n\n"
+        "7️⃣ 7️⃣ 7️⃣ — <b>20.0x</b>\n"
+        "🍸 🍸 🍸 — <b>6.0x</b>\n"
+        "🍋 🍋 🍋 — <b>6.0x</b>\n"
+        "🍇 🍇 🍇 — <b>6.0x</b>\n"
+        "7️⃣ 7️⃣ ❔ — <b>1.5x</b>\n"
+        "❔ 7️⃣ 7️⃣ — <b>1.0x</b>\n"
+        "🍸 🍸 ❔ — <b>0.5x</b>\n"
+        "🍋 🍋 ❔ — <b>0.5x</b>\n"
+        "🍇 🍇 ❔ — <b>0.5x</b>\n\n"
+        "❔ <i>represents any symbol.</i>\n\n"
+        f"⬆️ Choose a bet or enter <code>/emojislot amount</code>\n"
+        f"Minimum bet — <b>{format_balance_in_currency(EMOJI_SLOTS_MIN_BET, user_currency)}</b>\n\n"
+        f"💵 <b>Real balance</b> {format_balance_in_currency(balance, user_currency)}"
+    )
+
+
+def _emoji_slots_payout(reels: tuple[str, str, str]) -> tuple[float, str]:
+    """Return total-return multiplier and a stable history label."""
+    first, second, third = reels
+    if reels == ("7️⃣", "7️⃣", "7️⃣"):
+        return 20.0, "jackpot"
+    if first == second == third and first != "7️⃣":
+        return 6.0, "triple"
+    if first == second == "7️⃣":
+        return 1.5, "double_seven_left"
+    if second == third == "7️⃣":
+        return 1.0, "double_seven_right"
+    if first == second and first != "7️⃣":
+        return 0.5, "pair"
+    if second == third and second != "7️⃣":
+        return 0.5, "pair"
+    return 0.0, "loss"
+
+
+async def _emoji_slots_spin(
+    update: Update,
+    context: ContextTypes.DEFAULT_TYPE,
+    bet_amount_usd: float,
+    source_message=None,
+) -> None:
+    """Place one normal casino bet, spin, settle, and show the next actions."""
+    user = update.effective_user
+    if not user:
+        return
+    user_id = str(user.id)
+    user_currency = get_user_currency(user_id)
+    bet_amount_usd = round(float(bet_amount_usd), 2)
+
+    if bet_amount_usd < EMOJI_SLOTS_MIN_BET:
+        text = (
+            f"❌ Minimum bet is "
+            f"{format_balance_in_currency(EMOJI_SLOTS_MIN_BET, user_currency)}."
+        )
+        if source_message:
+            await source_message.edit_text(text)
+        else:
+            await update.message.reply_text(text)
+        return
+    if not check_max_bet(bet_amount_usd):
+        text = (
+            f"❌ Maximum bet is "
+            f"{format_balance_in_currency(MAX_BET, user_currency)}."
+        )
+        if source_message:
+            await source_message.edit_text(text)
+        else:
+            await update.message.reply_text(text)
+        return
+
+    current_balance = get_user_balance(user_id)
+    if bet_amount_usd > current_balance:
+        text = (
+            "❌ <b>Balance is too low</b>\n\n"
+            f"Bet: {format_balance_in_currency(bet_amount_usd, user_currency)}\n"
+            f"Real balance: {format_balance_in_currency(current_balance, user_currency)}"
+        )
+        keyboard = InlineKeyboardMarkup([[
+            InlineKeyboardButton("📥 Deposit", callback_data="crypto_deposit"),
+        ]])
+        if source_message:
+            await source_message.edit_text(text, reply_markup=keyboard, parse_mode=ParseMode.HTML)
+        else:
+            await update.message.reply_text(text, reply_markup=keyboard, parse_mode=ParseMode.HTML)
+        return
+
+    # Use the same protected real-balance primitive as the other casino games.
+    # This game is a single atomic spin, so it does not need an active_games entry.
+    if not ultra_secure_deduct_user_balance(user_id, bet_amount_usd, "emoji_slots_bet"):
+        text = "❌ Your balance changed before the bet could be placed. Please try again."
+        if source_message:
+            await source_message.edit_text(text)
+        else:
+            await update.message.reply_text(text)
+        return
+
+    track_wagering(user_id, bet_amount_usd, 20.0)
+    spin_text = (
+        "🎰 <b>EMOJI SLOTS</b>\n\n"
+        f"Bet: <b>{format_balance_in_currency(bet_amount_usd, user_currency)}</b>\n\n"
+        "⏳ <b>Spinning...</b>"
+    )
+    if source_message:
+        await source_message.edit_text(spin_text, parse_mode=ParseMode.HTML)
+    else:
+        source_message = await update.message.reply_text(spin_text, parse_mode=ParseMode.HTML)
+    await asyncio.sleep(1.2)
+
+    reels = tuple(random.choice(EMOJI_SLOTS_SYMBOLS) for _ in range(3))
+    multiplier, outcome = _emoji_slots_payout(reels)
+    winnings = round(bet_amount_usd * multiplier, 8)
+    net_profit = round(winnings - bet_amount_usd, 8)
+
+    if winnings > 0:
+        ultra_secure_add_user_balance(user_id, winnings, "emoji_slots_win")
+    if net_profit > 0:
+        deduct_house_balance(net_profit)
+    elif net_profit < 0:
+        add_house_balance(abs(net_profit))
+        add_loss_to_rakeback(user_id, abs(net_profit))
+
+    result_type = "win" if multiplier >= 1.0 else "loss"
+    add_match_history(user_id, "emoji_slots", bet_amount_usd, result_type, winnings)
+    save_data_critical()
+
+    if multiplier >= 1.0:
+        headline = "🏆 <b>WIN!</b>" if multiplier < 6 else "🔥 <b>BIG WIN!</b>"
+        if multiplier >= 20:
+            headline = "🎉 <b>JACKPOT!</b>"
+        detail = (
+            f"{headline}\n"
+            f"You won <b>{format_balance_in_currency(winnings, user_currency)}</b> "
+            f"({multiplier:.1f}x)"
+        )
+    else:
+        detail = (
+            "❌ <b>No winning combination</b>\n"
+            f"Lost {format_balance_in_currency(abs(net_profit), user_currency)}"
+        )
+
+    result_text = (
+        "🎰 <b>EMOJI SLOTS RESULT</b>\n\n"
+        f"<b>{'  '.join(reels)}</b>\n\n"
+        f"{detail}\n\n"
+        f"💵 Real balance: "
+        f"<b>{format_balance_in_currency(get_user_balance(user_id), user_currency)}</b>"
+    )
+    await source_message.edit_text(
+        result_text,
+        reply_markup=_emoji_slots_result_keyboard(user_id, bet_amount_usd),
+        parse_mode=ParseMode.HTML,
+    )
+
+
+async def emojislot_command(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
+    """Start the Rollers Emoji Slots game using the normal casino balance."""
+    user = update.effective_user
+    if not update.message or not user:
+        return
+    user_id = str(user.id)
+    user_currency = get_user_currency(user_id)
+    if not context.args:
+        await update.message.reply_text(
+            _emoji_slots_rules_text(user_id, user_currency),
+            reply_markup=_emoji_slots_bet_keyboard(user_id, user_currency),
+            parse_mode=ParseMode.HTML,
+        )
+        return
+    try:
+        bet_input = parse_bet_amount(user_id, context.args[0])
+        if bet_input == -1.0:
+            raise ValueError("below minimum")
+        if bet_input <= 0:
+            raise ValueError("invalid amount")
+        await _emoji_slots_spin(update, context, bet_input)
+    except (TypeError, ValueError, IndexError):
+        await update.message.reply_text(
+            f"❌ Invalid bet. Use <code>/emojislot 5</code> "
+            f"with a minimum of {format_balance_in_currency(EMOJI_SLOTS_MIN_BET, user_currency)}.",
+            parse_mode=ParseMode.HTML,
+        )
+
+
+async def emojislot_callback(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
+    """Handle Emoji Slots quick bets and replay controls."""
+    query = update.callback_query
+    user = update.effective_user
+    if not query or not user:
+        return
+    parts = (query.data or "").split(":")
+    if len(parts) < 2 or parts[1] != str(user.id):
+        await query.answer("This game button belongs to another player.", show_alert=True)
+        return
+    await query.answer()
+    action = parts[0]
+    if action == "eslots_balance":
+        user_id = str(user.id)
+        await query.edit_message_text(
+            _emoji_slots_rules_text(user_id, get_user_currency(user_id)),
+            reply_markup=_emoji_slots_bet_keyboard(user_id, get_user_currency(user_id)),
+            parse_mode=ParseMode.HTML,
+        )
+        return
+    if action == "eslots_change":
+        user_id = str(user.id)
+        await query.edit_message_text(
+            _emoji_slots_rules_text(user_id, get_user_currency(user_id)),
+            reply_markup=_emoji_slots_bet_keyboard(user_id, get_user_currency(user_id)),
+            parse_mode=ParseMode.HTML,
+        )
+        return
+    if action not in {"eslots_bet", "eslots_again"} or len(parts) != 3:
+        return
+    try:
+        bet_amount_usd = int(parts[2]) / 100.0
+    except ValueError:
+        return
+    await _emoji_slots_spin(update, context, bet_amount_usd, source_message=query.message)
+
 
 async def plinko_command(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     """Handle /plinko command - animated plinko game."""
@@ -38612,6 +38890,11 @@ def main():
     application.add_handler(CommandHandler("hilo", hilo_command))
     application.add_handler(CommandHandler(["blackjack", "bj"], blackjack_command))
     application.add_handler(CommandHandler("slots", slots_command))
+    application.add_handler(CommandHandler(["emojislot", "eslots"], emojislot_command))
+    application.add_handler(CallbackQueryHandler(
+        emojislot_callback,
+        pattern=r"^eslots_(bet|again|change|balance):",
+    ))
     # /crossyroad (Chicken Cross) command removed per owner request
     application.add_handler(CommandHandler("claw", claw_command))
     application.add_handler(CommandHandler("sicbo", sicbo_command))

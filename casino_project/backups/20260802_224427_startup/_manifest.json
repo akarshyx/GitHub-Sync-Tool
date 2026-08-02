@@ -1,6 +1,6 @@
 {
-  "ts": "20260722_212041",
-  "label": "scheduled",
+  "ts": "20260802_224427",
+  "label": "startup",
   "copied": [
     "casino_data.json",
     "balances_backup.json",
