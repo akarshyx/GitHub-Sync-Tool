@@ -1,6 +1,6 @@
-# [Project name]
+# Rollers Casino Telegram Bot
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+A Telegram casino bot with casino games, player balances, deposits, withdrawals, referrals, and per-player language preferences.
 
 ## Run & Operate
 
@@ -30,11 +30,13 @@ _Populate as you build — non-obvious choices a reader couldn't infer from the 
 
 ## Product
 
-_Describe the high-level user-facing capabilities of this app once they exist._
+- Telegram casino lobby and games
+- Player profiles, balances, bonuses, deposits, and withdrawals
+- Per-player language selection with 20 supported languages
 
 ## User preferences
 
-_Populate as you build — explicit user instructions worth remembering across sessions._
+- Keep the existing currency behavior unchanged; language selection must be independent of currency selection.
 
 ## Gotchas
 

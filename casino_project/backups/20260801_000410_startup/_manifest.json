@@ -1,0 +1,11 @@
+{
+  "ts": "20260801_000410",
+  "label": "startup",
+  "copied": [
+    "casino_data.json",
+    "balances_backup.json",
+    "active_rains.json",
+    "transaction_log.json"
+  ],
+  "failed": []
+}

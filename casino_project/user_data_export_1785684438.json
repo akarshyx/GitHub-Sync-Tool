@@ -1,0 +1,6016 @@
+{
+  "timestamp": 1785684438.9249876,
+  "export_date": "Sun Aug  2 15:27:18 2026",
+  "total_users": 114,
+  "user_balances": {
+    "8598790977": 92.8,
+    "6507885059": 0.19,
+    "7113807703": 0.07,
+    "1780038976": 0.0,
+    "8295319474": 537.4,
+    "8704135166": 0.0,
+    "8639404236": 4213.0,
+    "7204920399": 0.0,
+    "8159435186": 0.0,
+    "6978683167": 0.0,
+    "8865424831": 0.0,
+    "7648908177": 0.0,
+    "8951941404": 0.0,
+    "7745540885": 0.0,
+    "6802588166": 14.76,
+    "7406836048": 0.0,
+    "8231474907": 0.0,
+    "5075000706": 0.0,
+    "8946728489": 0.0,
+    "8079647641": 0.0,
+    "6116592966": 0.0,
+    "7704911830": 0.0,
+    "7994429864": 0.0,
+    "6681868029": 0.0,
+    "8937539667": 0.85555556,
+    "8743104058": 0.55555556,
+    "6503959336": 0.55555556,
+    "2108489326": 0.55555556,
+    "8760727472": 0.55555556,
+    "7062506899": 0.55555556,
+    "8750330799": 0.55555556,
+    "8831535494": 0.55555556,
+    "7756061444": 0.0,
+    "8205342562": 0.0,
+    "8266307749": 0.0,
+    "8229783512": 0.0,
+    "8506761820": 0.001284,
+    "8258313408": 0.0,
+    "8717633369": 0.0,
+    "8461511785": 0.0,
+    "8839955120": 0.0,
+    "5050725779": 0.0,
+    "6099759631": 0.16,
+    "932498457": 0.0,
+    "6895266893": 0.0,
+    "971756831": 0.0,
+    "7691784163": 0.0,
+    "5770536017": 0.0,
+    "7921582588": 0.0,
+    "6480187723": 0.0,
+    "8280138098": 0.53,
+    "7413708155": 0.0,
+    "8780174502": 0.0,
+    "8325036940": 0.0,
+    "8690985146": 0.0,
+    "6600468296": 0.0,
+    "1991832652": 0.0,
+    "8749482236": 1.64,
+    "8662100688": 0.0,
+    "8373836291": 0.0,
+    "8904512013": 0.0,
+    "8084620044": 0.0,
+    "8620081053": 0.56,
+    "8710865945": 0.55555556,
+    "7845098510": 0.55555556,
+    "5788738701": 0.55555556,
+    "8763634553": 0.55555556,
+    "8920102057": 0.55555556,
+    "8096562734": 0.55555556,
+    "8662645382": 0.0,
+    "8952215621": 0.0,
+    "6898048310": 0.0,
+    "8760685069": 0.0,
+    "952499324": 0.0,
+    "7112786656": 0.0,
+    "7287677392": 0.0,
+    "7248029703": 0.0,
+    "8814154271": 0.0,
+    "6711038704": 14.2,
+    "6158372230": 0.0002,
+    "8530747916": 0.0,
+    "6939278837": 0.0,
+    "8865598818": 0.0,
+    "8753164790": 0.0,
+    "8015937977": 0.0,
+    "6367783103": 0.0,
+    "8570392376": 0.0,
+    "8076103125": 0.0,
+    "8168761718": 0.0,
+    "5272482837": 0.8,
+    "8720350091": 0.0,
+    "6325809246": 0.0,
+    "8125273430": 0.0,
+    "5555850903": 0.0,
+    "1321462855": 0.0,
+    "7168902486": 0.0,
+    "7145628016": 0.0,
+    "8393155020": 0.0,
+    "8273511817": 0.0,
+    "8239365440": 0.0,
+    "7608337419": 0.0,
+    "8215990557": 0.0,
+    "8263690986": 0.0,
+    "8177056357": 0.0,
+    "8471618852": 0.0,
+    "8214163704": 0.0,
+    "7774222797": 0.0,
+    "8181011479": 0.0,
+    "7957326461": 855.55,
+    "6098840887": 0.0,
+    "8848870537": 0.0,
+    "5276791063": 0.0,
+    "8726012241": 65.6566,
+    "8451331125": 0.0
+  },
+  "user_profiles": {
+    "8598790977": {
+      "joined_at": 1783967080.4049542,
+      "username": "arshxy",
+      "first_name": "Arshy",
+      "currency": "USD",
+      "lt_games": 187,
+      "lt_wins": 57,
+      "lt_won": 8542.83,
+      "lt_wagered": 9005.789999999999,
+      "lt_first_game_ts": 1783967158,
+      "lt_last_game_ts": 1785520650,
+      "photo_url": "https://t.me/i/userpic/320/0qEiCLw5pnghDYeK-8d0URme9cTZooBKYLCAueWjmjnNIOAt8XuaFX9__fdb56Et.svg"
+    },
+    "6507885059": {
+      "first_name": "@I_am_batman777",
+      "username": "",
+      "joined": 1784003003,
+      "joined_at": 1784003165.4017515,
+      "currency": "USD",
+      "lt_games": 26,
+      "lt_wins": 11,
+      "lt_won": 70.44,
+      "lt_wagered": 87.8,
+      "lt_first_game_ts": 1784003287,
+      "lt_last_game_ts": 1784517096
+    },
+    "7113807703": {
+      "first_name": "@Bye_life746362",
+      "username": "",
+      "joined": 1784004424,
+      "lt_games": 6,
+      "lt_wins": 2,
+      "lt_won": 3.84,
+      "lt_wagered": 7.1,
+      "lt_first_game_ts": 1784004547,
+      "lt_last_game_ts": 1784498596,
+      "joined_at": 1784004547
+    },
+    "8704135166": {
+      "joined_at": 1784006929.536442,
+      "username": "",
+      "first_name": "Prashant",
+      "currency": "USD"
+    },
+    "8295319474": {
+      "lt_games": 139,
+      "lt_wins": 27,
+      "lt_won": 2204.73,
+      "lt_wagered": 3291.7607555600002,
+      "lt_first_game_ts": 1784006964,
+      "lt_last_game_ts": 1785531271,
+      "joined_at": 1784007291.8823645,
+      "username": "esdikidd",
+      "first_name": "tanyy",
+      "currency": "USD"
+    },
+    "8639404236": {
+      "first_name": "@rollersgamebot",
+      "username": "",
+      "joined": 1784007299
+    },
+    "7204920399": {
+      "joined_at": 1784007542.1919968,
+      "username": "vqxzo",
+      "first_name": "King",
+      "currency": "USD"
+    },
+    "6978683167": {
+      "username": "plokhoybrat",
+      "first_name": "\u043f\u043b\u043e\u0445\u043e\u0439 \u0431\u0440\u0430\u0442",
+      "currency": "USD",
+      "joined_at": 1784011892.1191552
+    },
+    "8865424831": {
+      "joined_at": 1784019162.73302,
+      "username": "soraaxio",
+      "first_name": "wo\ud83d\udcd3",
+      "currency": "USD"
+    },
+    "8951941404": {
+      "first_name": "@Max2030000",
+      "username": "",
+      "joined": 1784102220,
+      "joined_at": 1784102235.6631854,
+      "currency": "USD",
+      "lt_games": 1,
+      "lt_wins": 0,
+      "lt_won": 0.0,
+      "lt_wagered": 1.0,
+      "lt_first_game_ts": 1784102269,
+      "lt_last_game_ts": 1784102269
+    },
+    "7745540885": {
+      "joined_at": 1784133199.8155355,
+      "username": "",
+      "first_name": "Subhendu",
+      "currency": "USD"
+    },
+    "6802588166": {
+      "first_name": "@expensiveshit",
+      "username": "",
+      "joined": 1784134743,
+      "joined_at": 1784134771.8389125,
+      "currency": "USD",
+      "lt_games": 5,
+      "lt_wins": 3,
+      "lt_won": 5.76,
+      "lt_wagered": 5.0,
+      "lt_first_game_ts": 1784137327,
+      "lt_last_game_ts": 1784137413
+    },
+    "8231474907": {
+      "joined_at": 1784141359.1998034,
+      "username": "ElGHT33N",
+      "first_name": "\ud80c\udda9 \ud835\udc74 \ud835\udf36 \ud835\udc79 \ud835\udc6a \ud835\udc76 \ud834\udd9f. @raika",
+      "currency": "USD"
+    },
+    "8946728489": {
+      "joined_at": 1784142818.6301816,
+      "username": "miscredit",
+      "first_name": "!\u0645\u0635\u062f\u0631",
+      "currency": "USD"
+    },
+    "8079647641": {
+      "joined_at": 1784252719.0797896,
+      "username": "akki_286",
+      "first_name": "Akki",
+      "currency": "USD",
+      "lt_games": 10,
+      "lt_wins": 6,
+      "lt_won": 31.827599999999997,
+      "lt_wagered": 26.47027089457037,
+      "lt_first_game_ts": 1784253423,
+      "lt_last_game_ts": 1784253902
+    },
+    "6116592966": {
+      "first_name": "@R1_FF1",
+      "username": "",
+      "joined": 1784254354,
+      "lt_games": 15,
+      "lt_wins": 3,
+      "lt_won": 180.0,
+      "lt_wagered": 532.5,
+      "lt_first_game_ts": 1784254391,
+      "lt_last_game_ts": 1784262051
+    },
+    "7994429864": {
+      "first_name": "@RushpayManager_717",
+      "username": "",
+      "joined": 1784255909,
+      "joined_at": 1784256032.8723228,
+      "currency": "USD",
+      "lt_games": 3,
+      "lt_wins": 1,
+      "lt_won": 2.0,
+      "lt_wagered": 5.5,
+      "lt_first_game_ts": 1784256583,
+      "lt_last_game_ts": 1784451934
+    },
+    "8937539667": {
+      "joined_at": 1784261961.691559,
+      "username": "Pratyushbishtt",
+      "first_name": "\ud835\udc43\ud835\udc5f\ud835\udc4e\ud835\udc61\ud835\udc66\ud835\udc62\ud835\udc60\u210e \ud835\udc4f\ud835\udc52\ud835\udc4e\ud835\udc60\ud835\udc61\ud83d\udc0a",
+      "currency": "USD",
+      "lt_games": 13,
+      "lt_wins": 8,
+      "lt_won": 13.7,
+      "lt_wagered": 15.4,
+      "lt_first_game_ts": 1784262159,
+      "lt_last_game_ts": 1784262442
+    },
+    "8831535494": {
+      "joined_at": 1784262853.120953,
+      "username": "Sherstaken",
+      "first_name": "\ud835\udde6\ud835\uddf5\ud835\uddf2\ud835\uddff-\ud835\uddd8-\ud835\udde6\ud835\ude01\ud835\uddee\ud835\uddf8\ud835\uddf2",
+      "currency": "USD"
+    },
+    "8750330799": {
+      "joined_at": 1784262877.99567,
+      "username": "Ommmqhadev",
+      "first_name": "Mahakal/",
+      "currency": "USD"
+    },
+    "7062506899": {
+      "joined_at": 1784263416.3626165,
+      "username": "sacmmed",
+      "first_name": "\ud83d\udea8",
+      "currency": "USD"
+    },
+    "8743104058": {
+      "joined_at": 1784264291.2909539,
+      "username": "asurify",
+      "first_name": "Arush!",
+      "currency": "USD"
+    },
+    "7756061444": {
+      "joined_at": 1784265728.9176092,
+      "username": "DARKWEBPROVIDER",
+      "first_name": "Roleplayxwebs",
+      "currency": "USD"
+    },
+    "8205342562": {
+      "joined_at": 1784266738.0967007,
+      "username": "subash20034july",
+      "first_name": "Subash",
+      "currency": "USD"
+    },
+    "8266307749": {
+      "joined_at": 1784266759.5231476,
+      "username": "THEBLACKHATHERE",
+      "first_name": "THE PRO CARDER",
+      "currency": "USD"
+    },
+    "8229783512": {
+      "joined_at": 1784266770.6975656,
+      "username": "primesale786",
+      "first_name": "Prime Sale",
+      "currency": "USD"
+    },
+    "8506761820": {
+      "joined_at": 1784266789.8628438,
+      "username": "HawasXSuport",
+      "first_name": "HawasXSupport",
+      "currency": "USD",
+      "lt_games": 13,
+      "lt_wins": 6,
+      "lt_won": 13.44,
+      "lt_wagered": 20.84,
+      "lt_first_game_ts": 1784468429,
+      "lt_last_game_ts": 1784469324
+    },
+    "8258313408": {
+      "joined_at": 1784266807.8816063,
+      "username": "",
+      "first_name": "COLLECTION",
+      "currency": "USD",
+      "lt_games": 3,
+      "lt_wins": 2,
+      "lt_won": 26.88,
+      "lt_wagered": 33.879999999999995,
+      "lt_first_game_ts": 1784305515,
+      "lt_last_game_ts": 1784305549
+    },
+    "8717633369": {
+      "joined_at": 1784266837.1853528,
+      "username": "Ninxzaah1",
+      "first_name": "Jony Sins\ud83d\ude0b",
+      "currency": "USD"
+    },
+    "8461511785": {
+      "joined_at": 1784267018.1387904,
+      "username": "RISKREPOSTGROU",
+      "first_name": "RISK\ud83d\udcc8",
+      "currency": "USD"
+    },
+    "8839955120": {
+      "joined_at": 1784267126.7428956,
+      "username": "",
+      "first_name": "Rai",
+      "currency": "USD",
+      "lt_games": 46,
+      "lt_wins": 11,
+      "lt_won": 1139.1799999999998,
+      "lt_wagered": 1682.21,
+      "lt_first_game_ts": 1784301105,
+      "lt_last_game_ts": 1784503592
+    },
+    "5050725779": {
+      "joined_at": 1784267136.554331,
+      "username": "Vaibhav001z",
+      "first_name": "Vaibhav",
+      "currency": "USD"
+    },
+    "6099759631": {
+      "first_name": "@Vansh0572",
+      "username": "",
+      "joined": 1784267823,
+      "joined_at": 1784267839.7443078,
+      "currency": "USD"
+    },
+    "932498457": {
+      "joined_at": 1784274557.0642722,
+      "username": "",
+      "first_name": "RAKESH",
+      "currency": "USD"
+    },
+    "6895266893": {
+      "joined_at": 1784275603.1786964,
+      "username": "arocltai0813",
+      "first_name": "Striff",
+      "currency": "USD"
+    },
+    "971756831": {
+      "joined_at": 1784280439.5479481,
+      "username": "Sourabh98939",
+      "first_name": "Sourabh",
+      "currency": "USD"
+    },
+    "5770536017": {
+      "joined_at": 1784288106.9437354,
+      "username": "kunalrajoriya01",
+      "first_name": "Kunal",
+      "currency": "USD"
+    },
+    "7921582588": {
+      "lt_games": 7,
+      "lt_wins": 1,
+      "lt_won": 14.0,
+      "lt_wagered": 61.019999999999996,
+      "lt_first_game_ts": 1784303852,
+      "lt_last_game_ts": 1784310279,
+      "joined_at": 1784304598.0069299,
+      "username": "",
+      "first_name": "@rupeecasino",
+      "currency": "USD"
+    },
+    "6480187723": {
+      "first_name": "@Panoramicowner",
+      "username": "",
+      "joined": 1784307955,
+      "lt_games": 6,
+      "lt_wins": 2,
+      "lt_won": 5.529999999999999,
+      "lt_wagered": 9.530000000000001,
+      "lt_first_game_ts": 1784308067,
+      "lt_last_game_ts": 1784308271,
+      "joined_at": 1784308126.089571,
+      "currency": "USD"
+    },
+    "8280138098": {
+      "first_name": "@Selma069",
+      "username": "",
+      "joined": 1784308506,
+      "lt_games": 6,
+      "lt_wins": 2,
+      "lt_won": 9.45,
+      "lt_wagered": 12.92,
+      "lt_first_game_ts": 1784308620,
+      "lt_last_game_ts": 1784309243
+    },
+    "7413708155": {
+      "joined_at": 1784308744.2733753,
+      "username": "jarvis_retard",
+      "first_name": "\u200b\ud835\udc09\ud835\udc00\ud835\udc11\ud835\udc15\ud835\udc08\ud835\udc12",
+      "currency": "USD",
+      "lt_games": 5,
+      "lt_wins": 4,
+      "lt_won": 40.74,
+      "lt_wagered": 43.739999999999995,
+      "lt_first_game_ts": 1784309179,
+      "lt_last_game_ts": 1784310598
+    },
+    "6600468296": {
+      "joined_at": 1784328577.5364273,
+      "username": "BluAck001",
+      "first_name": "Enyinna Ogbonna\"Meshchain.Ai\"",
+      "currency": "USD"
+    },
+    "1991832652": {
+      "joined_at": 1784337146.1292906,
+      "username": "mongoloide",
+      "first_name": "\u13d5\u13c2\u13cb\u13b7\u13a5\u13dd \ud83c\uddf1\ud83c\uddf0 @dices",
+      "currency": "USD"
+    },
+    "8749482236": {
+      "first_name": "Adrash",
+      "username": "",
+      "joined": 1784468042,
+      "joined_at": 1784468905.4786093,
+      "currency": "USD",
+      "lt_games": 4,
+      "lt_wins": 2,
+      "lt_won": 3.84,
+      "lt_wagered": 6.0,
+      "lt_first_game_ts": 1784469072,
+      "lt_last_game_ts": 1784535216
+    },
+    "8662100688": {
+      "joined_at": 1784468439.486036,
+      "username": "DoingFraud",
+      "first_name": "Lipsy",
+      "currency": "USD"
+    },
+    "8084620044": {
+      "joined_at": 1784488100.1337283,
+      "username": "pavkata00",
+      "first_name": "Pafkata0",
+      "currency": "USD"
+    },
+    "8763634553": {
+      "joined_at": 1784489792.29206,
+      "username": "BILLU_PEPA",
+      "first_name": "\u0938\u092e\u093e\u091c \u0915\u0932\u094d\u092f\u093e\u0923 \u0935\u093f\u092d\u093e\u0917 ( BILLU ) 5000$ \u0915\u0940 \u0916\u094b\u091c \u092e\u0947\u0902",
+      "currency": "USD"
+    },
+    "8620081053": {
+      "joined_at": 1784489847.7579796,
+      "username": "Virat04121999",
+      "first_name": "Free",
+      "currency": "USD",
+      "lt_games": 7,
+      "lt_wins": 1,
+      "lt_won": 4.0,
+      "lt_wagered": 12.0,
+      "lt_first_game_ts": 1784490456,
+      "lt_last_game_ts": 1784492644
+    },
+    "8662645382": {
+      "joined_at": 1784490470.2006419,
+      "username": "cottains",
+      "first_name": "Saddy",
+      "currency": "USD"
+    },
+    "8904512013": {
+      "first_name": "@Valeriasave",
+      "username": "",
+      "joined": 1784491103,
+      "lt_games": 7,
+      "lt_wins": 0,
+      "lt_won": 0.0,
+      "lt_wagered": 42.25,
+      "lt_first_game_ts": 1784491122,
+      "lt_last_game_ts": 1784588229,
+      "joined_at": 1784491728.9476566,
+      "currency": "USD"
+    },
+    "8952215621": {
+      "first_name": "@Avinash7289",
+      "username": "",
+      "joined": 1784494649,
+      "lt_games": 11,
+      "lt_wins": 6,
+      "lt_won": 20.47,
+      "lt_wagered": 20.439999999999998,
+      "lt_first_game_ts": 1784494826,
+      "lt_last_game_ts": 1784755199,
+      "joined_at": 1784495076.9103467,
+      "currency": "USD"
+    },
+    "7845098510": {
+      "joined_at": 1784535703.488051,
+      "username": "araloI",
+      "first_name": "ara",
+      "currency": "USD"
+    },
+    "7112786656": {
+      "joined_at": 1784539936.947913,
+      "username": "zombieout",
+      "first_name": "0xASM",
+      "currency": "USD"
+    },
+    "7287677392": {
+      "joined_at": 1784540397.2349498,
+      "username": "",
+      "first_name": "NGALU",
+      "currency": "USD"
+    },
+    "5788738701": {
+      "joined_at": 1784540849.1300797,
+      "username": "qtaww",
+      "first_name": "\u3164\ud835\ude4f\ud835\ude43\ud835\ude3c\ud835\ude49\ud835\ude4a\ud835\ude4e",
+      "currency": "USD"
+    },
+    "8814154271": {
+      "joined_at": 1784587362.0622027,
+      "username": "lockemuphoe",
+      "first_name": "777 @dices",
+      "currency": "USD"
+    },
+    "6711038704": {
+      "first_name": "@boondocs",
+      "username": "",
+      "joined": 1784587404,
+      "joined_at": 1784587449.098012,
+      "currency": "USD",
+      "lt_games": 2,
+      "lt_wins": 2,
+      "lt_won": 19.2,
+      "lt_wagered": 10.0,
+      "lt_first_game_ts": 1784587570,
+      "lt_last_game_ts": 1784587584
+    },
+    "7406836048": {
+      "first_name": "@Tumpshere",
+      "username": "",
+      "joined": 1784653514,
+      "lt_games": 1,
+      "lt_wins": 0,
+      "lt_won": 0.0,
+      "lt_wagered": 1.0,
+      "lt_first_game_ts": 1784653544,
+      "lt_last_game_ts": 1784653544
+    },
+    "6939278837": {
+      "joined_at": 1784666036.0153747,
+      "username": "frankiopop",
+      "first_name": "Bnc",
+      "currency": "USD"
+    },
+    "6158372230": {
+      "first_name": "@crazy_ff06",
+      "username": "",
+      "joined": 1784724454,
+      "lt_games": 1,
+      "lt_wins": 0,
+      "lt_won": 0.0,
+      "lt_wagered": 2.0,
+      "lt_first_game_ts": 1784724552,
+      "lt_last_game_ts": 1784724552,
+      "joined_at": 1784724552,
+      "currency": "USD"
+    },
+    "8865598818": {
+      "joined_at": 1784728143.2679489,
+      "username": "NOTRICH_0",
+      "first_name": "M",
+      "currency": "USD"
+    },
+    "8753164790": {
+      "joined_at": 1784728164.0623064,
+      "username": "KING02g",
+      "first_name": "21.6$ road 500$",
+      "currency": "USD"
+    },
+    "8015937977": {
+      "joined_at": 1784728192.9369576,
+      "username": "",
+      "first_name": "BIG SHORT \ud83d\udc80",
+      "currency": "USD"
+    },
+    "6367783103": {
+      "joined_at": 1784728436.613842,
+      "username": "KingGotAura",
+      "first_name": "\u23e4\u035f\u035e \uaadf\u250a\ud835\udc0a\ud835\udc08\ud835\udc0d\ud835\udc06 \ud835\udc07\ud835\udc04\ud835\udc11\ud835\udc04 !! \ud83e\uddff",
+      "currency": "USD"
+    },
+    "8570392376": {
+      "joined_at": 1784728739.724222,
+      "username": "",
+      "first_name": "World @raika",
+      "currency": "USD"
+    },
+    "8076103125": {
+      "joined_at": 1784728763.7094448,
+      "username": "Cwrlo",
+      "first_name": "Flertless",
+      "currency": "USD"
+    },
+    "8168761718": {
+      "joined_at": 1784729006.6417427,
+      "username": "samueldedest",
+      "first_name": "Samuel",
+      "currency": "USD"
+    },
+    "5272482837": {
+      "joined_at": 1784730703.1407676,
+      "username": "",
+      "first_name": "Suhel",
+      "currency": "USD"
+    },
+    "8720350091": {
+      "joined_at": 1784741881.0497649,
+      "username": "xRefunderBhai",
+      "first_name": "\ud83d\udd31 \u2014 \ud835\ude3f\ud835\ude3c\ud835\ude50\ud835\ude3f \u2014 \ud83e\udd77",
+      "currency": "USD"
+    },
+    "6325809246": {
+      "joined_at": 1784742206.414391,
+      "username": "dhruv64indian",
+      "first_name": "Dhruv \ud81a\udcd0 \ud83d\udcb3 \ud83e\uddf0",
+      "currency": "USD"
+    },
+    "8125273430": {
+      "joined_at": 1784742219.1791706,
+      "username": "Avinash7289",
+      "first_name": "\u2014\u035e\u035f\u035e\u035f \ud835\udc00\ud835\udc15\ud835\udc08\ud835\udc0d\ud835\udc00\ud835\udc12\ud835\udc07 \ud83c\udf09",
+      "currency": "USD"
+    },
+    "5555850903": {
+      "joined_at": 1784742483.3348956,
+      "username": "",
+      "first_name": "Ge",
+      "currency": "USD"
+    },
+    "1321462855": {
+      "joined_at": 1784742523.824095,
+      "username": "",
+      "first_name": "\u0299\u026a\u0274\u026a\u028f\u1d00\u1d0d",
+      "currency": "USD"
+    },
+    "7168902486": {
+      "joined_at": 1784742788.0297987,
+      "username": "cfhhcxd",
+      "first_name": "\ud835\udce6\ud835\udce2",
+      "currency": "USD"
+    },
+    "7145628016": {
+      "joined_at": 1784742806.306548,
+      "username": "temny_starlord",
+      "first_name": "NAZIM KHAN",
+      "currency": "USD"
+    },
+    "8393155020": {
+      "joined_at": 1784742857.4946952,
+      "username": "bitch7588",
+      "first_name": "\u5fc3\u788e\u6cfd\u6cfd\u9171",
+      "currency": "USD"
+    },
+    "8273511817": {
+      "joined_at": 1784742861.8761237,
+      "username": "Zzphuyou1686",
+      "first_name": "\u53e4\u6708 \u65b9\u6e90 nft",
+      "currency": "USD"
+    },
+    "8239365440": {
+      "joined_at": 1784742866.5852585,
+      "username": "yankoao077",
+      "first_name": "\u3164\u3164 \u592a\u96be\u4e86",
+      "currency": "USD"
+    },
+    "7608337419": {
+      "joined_at": 1784742870.1823137,
+      "username": "xkkoqhl7",
+      "first_name": "\u5c0f\u7f8a",
+      "currency": "USD"
+    },
+    "8215990557": {
+      "joined_at": 1784742876.2205842,
+      "username": "U1988bai",
+      "first_name": "zhao feiyang",
+      "currency": "USD"
+    },
+    "8263690986": {
+      "joined_at": 1784742881.76189,
+      "username": "jihhang0557",
+      "first_name": "\u5409\u7965\u5c0f\u83dc",
+      "currency": "USD"
+    },
+    "8177056357": {
+      "joined_at": 1784742885.348227,
+      "username": "lwopopo7",
+      "first_name": "\u4e3d\u4e3d\u9171",
+      "currency": "USD"
+    },
+    "8471618852": {
+      "joined_at": 1784742888.8364131,
+      "username": "dnakot598",
+      "first_name": "\u98ce\u6247 \u7535",
+      "currency": "USD"
+    },
+    "8214163704": {
+      "joined_at": 1784742892.406787,
+      "username": "nanzzng66",
+      "first_name": "\u82b1 \u82b1",
+      "currency": "USD"
+    },
+    "7774222797": {
+      "joined_at": 1784742898.670124,
+      "username": "U1678ba7",
+      "first_name": "\u674e \u5c0f\u9732",
+      "currency": "USD"
+    },
+    "8181011479": {
+      "joined_at": 1784743062.4868152,
+      "username": "sagormalakarb",
+      "first_name": "Sagor Malakar",
+      "currency": "USD"
+    },
+    "7957326461": {
+      "lt_games": 27,
+      "lt_wins": 20,
+      "lt_won": 5629.41,
+      "lt_wagered": 3571.86,
+      "lt_first_game_ts": 1785520687,
+      "lt_last_game_ts": 1785528256
+    },
+    "6098840887": {
+      "joined_at": 1785526693.901044,
+      "username": "mavoswaggo",
+      "first_name": "riley",
+      "currency": "USD"
+    },
+    "8848870537": {
+      "joined_at": 1785530124.4072895,
+      "username": "",
+      "first_name": "Bandobaby29",
+      "currency": "USD"
+    },
+    "5276791063": {
+      "joined_at": 1785538131.1522465,
+      "username": "sunoash",
+      "first_name": "ASH MANAGER",
+      "currency": "USD"
+    },
+    "8451331125": {
+      "first_name": "@SMOKER09",
+      "username": "",
+      "joined": 1785552115,
+      "joined_at": 1785552139.4663925,
+      "currency": "USD",
+      "lt_games": 3,
+      "lt_wins": 1,
+      "lt_won": 28.8,
+      "lt_wagered": 45.0,
+      "lt_first_game_ts": 1785552296,
+      "lt_last_game_ts": 1785552360
+    }
+  },
+  "user_levels": {},
+  "user_wagering_totals": {
+    "8598790977": 11650.789999999999,
+    "6507885059": 89.1,
+    "7113807703": 7.1,
+    "8295319474": 3797.09075556,
+    "7204920399": 0.0,
+    "1780038976": 0.0,
+    "8951941404": 1.0,
+    "6802588166": 5.0,
+    "8079647641": 61.82159610922152,
+    "6116592966": 1212.5,
+    "7994429864": 18.5,
+    "8937539667": 11.4,
+    "6099759631": 4.0,
+    "8839955120": 1658.3799999999997,
+    "7921582588": 137.06,
+    "8258313408": 73.63999999999999,
+    "6480187723": 9.530000000000001,
+    "8280138098": 12.92,
+    "7413708155": 65.74,
+    "8506761820": 22.0,
+    "8749482236": 4.0,
+    "8620081053": 22.0,
+    "8904512013": 42.25,
+    "8952215621": 23.159999999999997,
+    "6711038704": 10.0,
+    "7406836048": 1.0,
+    "6158372230": 2.0,
+    "5272482837": 6.0,
+    "7957326461": 3915.86,
+    "8451331125": 45.0
+  },
+  "user_match_history": {
+    "8598790977": [
+      {
+        "timestamp": 1783967158,
+        "id": "58203",
+        "game": "dice",
+        "bet": 20.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -20.0
+      },
+      {
+        "timestamp": 1783967583,
+        "id": "83556",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1783967862,
+        "id": "62650",
+        "game": "dice",
+        "bet": 40.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -40.0
+      },
+      {
+        "timestamp": 1783969735,
+        "id": "35858",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1783970453,
+        "id": "53948",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1783970459,
+        "id": "59197",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1783985706,
+        "id": "06697",
+        "game": "dice",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1783986044,
+        "id": "44571",
+        "game": "dice",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 1.92,
+        "profit": 0.9199999999999999
+      },
+      {
+        "timestamp": 1783987650,
+        "id": "50805",
+        "game": "dice",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1783987801,
+        "id": "01713",
+        "game": "dice",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1783988197,
+        "id": "97820",
+        "game": "dice",
+        "bet": 20.0,
+        "result": "win",
+        "winnings": 38.4,
+        "profit": 18.4
+      },
+      {
+        "timestamp": 1783988688,
+        "id": "88464",
+        "game": "claw",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1783988858,
+        "id": "58020",
+        "game": "dice",
+        "bet": 5.0,
+        "result": "win",
+        "winnings": 9.6,
+        "profit": 4.6
+      },
+      {
+        "timestamp": 1783989060,
+        "id": "60656",
+        "game": "dice",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1783989310,
+        "id": "10447",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1783989315,
+        "id": "15984",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1783989559,
+        "id": "59027",
+        "game": "dice",
+        "bet": 20.0,
+        "result": "win",
+        "winnings": 38.4,
+        "profit": 18.4
+      },
+      {
+        "timestamp": 1783991714,
+        "id": "14583",
+        "game": "dice",
+        "bet": 10.0,
+        "result": "win",
+        "winnings": 19.2,
+        "profit": 9.2
+      },
+      {
+        "timestamp": 1783991859,
+        "id": "59074",
+        "game": "dice",
+        "bet": 10.0,
+        "result": "win",
+        "winnings": 19.2,
+        "profit": 9.2
+      },
+      {
+        "timestamp": 1783992120,
+        "id": "20911",
+        "game": "dice",
+        "bet": 2.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -2.0
+      },
+      {
+        "timestamp": 1783998318,
+        "id": "18564",
+        "game": "dice",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784002988,
+        "id": "88948",
+        "game": "dice",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784003327,
+        "id": "27050",
+        "game": "roulette",
+        "bet": 5.0,
+        "result": "win",
+        "winnings": 15.0,
+        "profit": 10.0
+      },
+      {
+        "timestamp": 1784003350,
+        "id": "50310",
+        "game": "roulette",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1784003366,
+        "id": "66501",
+        "game": "roulette",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1784003381,
+        "id": "81230",
+        "game": "roulette",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1784005221,
+        "id": "21452",
+        "game": "darts",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784007745,
+        "id": "45578",
+        "game": "dice",
+        "bet": 70.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -70.0
+      },
+      {
+        "timestamp": 1784007777,
+        "id": "77330",
+        "game": "blackjack",
+        "bet": 20.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -20.0
+      },
+      {
+        "timestamp": 1784007820,
+        "id": "20311",
+        "game": "dice",
+        "bet": 20.0,
+        "result": "win",
+        "winnings": 38.4,
+        "profit": 18.4
+      },
+      {
+        "timestamp": 1784239775,
+        "id": "75948",
+        "game": "dice",
+        "bet": 20.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -20.0
+      },
+      {
+        "timestamp": 1784240179,
+        "id": "79255",
+        "game": "dice",
+        "bet": 40.0,
+        "result": "win",
+        "winnings": 76.8,
+        "profit": 36.8
+      },
+      {
+        "timestamp": 1784240435,
+        "id": "35006",
+        "game": "predict",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1784240801,
+        "id": "01297",
+        "game": "predict",
+        "bet": 25.49,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -25.49
+      },
+      {
+        "timestamp": 1784244353,
+        "id": "53620",
+        "game": "dice",
+        "bet": 20.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -20.0
+      },
+      {
+        "timestamp": 1784254101,
+        "id": "01009",
+        "game": "darts",
+        "bet": 209.43,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -209.43
+      },
+      {
+        "timestamp": 1784254543,
+        "id": "43788",
+        "game": "dice",
+        "bet": 20.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -20.0
+      },
+      {
+        "timestamp": 1784254656,
+        "id": "56239",
+        "game": "predict",
+        "bet": 17.85,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -17.85
+      },
+      {
+        "timestamp": 1784256564,
+        "id": "64199",
+        "game": "dice",
+        "bet": 2.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -2.0
+      },
+      {
+        "timestamp": 1784256811,
+        "id": "11440",
+        "game": "coinflip",
+        "bet": 2.0,
+        "result": "win",
+        "winnings": 3.76,
+        "profit": 1.7599999999999998
+      },
+      {
+        "timestamp": 1784256875,
+        "id": "75799",
+        "game": "coinflip",
+        "bet": 2.0,
+        "result": "win",
+        "winnings": 3.76,
+        "profit": 1.7599999999999998
+      },
+      {
+        "timestamp": 1784257029,
+        "id": "29588",
+        "game": "coinflip",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784262395,
+        "id": "95111",
+        "game": "roulette",
+        "bet": 20.0,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -20.0
+      },
+      {
+        "timestamp": 1784262417,
+        "id": "17792",
+        "game": "roulette",
+        "bet": 20.0,
+        "result": "win",
+        "winnings": 60.0,
+        "profit": 40.0
+      },
+      {
+        "timestamp": 1784269356,
+        "id": "56418",
+        "game": "dice",
+        "bet": 20.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -20.0
+      },
+      {
+        "timestamp": 1784301329,
+        "id": "29445",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784301337,
+        "id": "37531",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784301342,
+        "id": "42030",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784301358,
+        "id": "58315",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784301423,
+        "id": "23238",
+        "game": "predict",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1784301701,
+        "id": "01582",
+        "game": "darts",
+        "bet": 45.67,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -45.67
+      },
+      {
+        "timestamp": 1784302291,
+        "id": "91991",
+        "game": "dice",
+        "bet": 100.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -100.0
+      },
+      {
+        "timestamp": 1784304714,
+        "id": "14805",
+        "game": "blackjack",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1784304764,
+        "id": "64112",
+        "game": "blackjack",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1784304815,
+        "id": "15158",
+        "game": "blackjack",
+        "bet": 20.0,
+        "result": "win",
+        "winnings": 40.0,
+        "profit": 20.0
+      },
+      {
+        "timestamp": 1784305128,
+        "id": "28610",
+        "game": "blackjack",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784306375,
+        "id": "75949",
+        "game": "coinflip",
+        "bet": 10.0,
+        "result": "win",
+        "winnings": 18.8,
+        "profit": 8.8
+      },
+      {
+        "timestamp": 1784307638,
+        "id": "38637",
+        "game": "dice",
+        "bet": 20.0,
+        "result": "win",
+        "winnings": 38.4,
+        "profit": 18.4
+      },
+      {
+        "timestamp": 1784308977,
+        "id": "77415",
+        "game": "basketball",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1784308996,
+        "id": "96129",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "win",
+        "winnings": 108.0,
+        "profit": 98.0
+      },
+      {
+        "timestamp": 1784309109,
+        "id": "09122",
+        "game": "sixseven",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784309125,
+        "id": "25418",
+        "game": "diamonds",
+        "bet": 5.0,
+        "result": "twopair",
+        "winnings": 10.0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1784309130,
+        "id": "30334",
+        "game": "diamonds",
+        "bet": 5.0,
+        "result": "twopair",
+        "winnings": 10.0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1784309133,
+        "id": "33875",
+        "game": "diamonds",
+        "bet": 5.0,
+        "result": "twopair",
+        "winnings": 10.0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1784309453,
+        "id": "53009",
+        "game": "darts",
+        "bet": 30.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -30.0
+      },
+      {
+        "timestamp": 1784310417,
+        "id": "17964",
+        "game": "roulette",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784311286,
+        "id": "86857",
+        "game": "darts",
+        "bet": 20.0,
+        "result": "win",
+        "winnings": 38.4,
+        "profit": 18.4
+      },
+      {
+        "timestamp": 1784312770,
+        "id": "70335",
+        "game": "dice",
+        "bet": 40.0,
+        "result": "win",
+        "winnings": 76.8,
+        "profit": 36.8
+      },
+      {
+        "timestamp": 1784313048,
+        "id": "48055",
+        "game": "soccer",
+        "bet": 200.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -200.0
+      },
+      {
+        "timestamp": 1784318823,
+        "id": "23463",
+        "game": "dice",
+        "bet": 20.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -20.0
+      },
+      {
+        "timestamp": 1784468100,
+        "id": "00445",
+        "game": "dice",
+        "bet": 10.0,
+        "result": "win",
+        "winnings": 19.2,
+        "profit": 9.2
+      },
+      {
+        "timestamp": 1784468717,
+        "id": "17324",
+        "game": "darts",
+        "bet": 3.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -3.0
+      },
+      {
+        "timestamp": 1784469954,
+        "id": "54242",
+        "game": "dice",
+        "bet": 8.0,
+        "result": "win",
+        "winnings": 15.36,
+        "profit": 7.359999999999999
+      },
+      {
+        "timestamp": 1784490572,
+        "id": "72115",
+        "game": "darts",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 1.92,
+        "profit": 0.9199999999999999
+      },
+      {
+        "timestamp": 1784490642,
+        "id": "42580",
+        "game": "tower",
+        "bet": 2.0,
+        "result": "win",
+        "winnings": 2.78,
+        "profit": 0.7799999999999998
+      },
+      {
+        "timestamp": 1784490983,
+        "id": "83918",
+        "game": "dice",
+        "bet": 48.87,
+        "result": "win",
+        "winnings": 93.83,
+        "profit": 44.96
+      },
+      {
+        "timestamp": 1784491007,
+        "id": "07000",
+        "game": "diamonds",
+        "bet": 5.0,
+        "result": "onepair",
+        "winnings": 0.5,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1784491010,
+        "id": "10984",
+        "game": "diamonds",
+        "bet": 5.0,
+        "result": "twopair",
+        "winnings": 10.0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1784491019,
+        "id": "19587",
+        "game": "diamonds",
+        "bet": 5.0,
+        "result": "onepair",
+        "winnings": 0.5,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1784491023,
+        "id": "23383",
+        "game": "diamonds",
+        "bet": 5.0,
+        "result": "nothing",
+        "winnings": 0.0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1784491026,
+        "id": "26815",
+        "game": "diamonds",
+        "bet": 5.0,
+        "result": "onepair",
+        "winnings": 0.5,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1784491030,
+        "id": "30516",
+        "game": "diamonds",
+        "bet": 5.0,
+        "result": "nothing",
+        "winnings": 0.0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1784491040,
+        "id": "40577",
+        "game": "sixseven",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1784491052,
+        "id": "52024",
+        "game": "sixseven",
+        "bet": 5.0,
+        "result": "win",
+        "winnings": 54.0,
+        "profit": 49.0
+      },
+      {
+        "timestamp": 1784491298,
+        "id": "98759",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784491303,
+        "id": "03507",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784491307,
+        "id": "07629",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784491308,
+        "id": "08675",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784491317,
+        "id": "17328",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784491321,
+        "id": "21688",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784491325,
+        "id": "25041",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784491328,
+        "id": "28693",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784491335,
+        "id": "35512",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784491394,
+        "id": "94795",
+        "game": "predict",
+        "bet": 26.33,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -26.33
+      },
+      {
+        "timestamp": 1784497539,
+        "id": "39544",
+        "game": "dice",
+        "bet": 20.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -20.0
+      },
+      {
+        "timestamp": 1784500198,
+        "id": "98321",
+        "game": "dice",
+        "bet": 20.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -20.0
+      },
+      {
+        "timestamp": 1784500224,
+        "id": "24419",
+        "game": "rps",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784500235,
+        "id": "35765",
+        "game": "rps",
+        "bet": 10.0,
+        "result": "win",
+        "winnings": 20.0,
+        "profit": 10.0
+      },
+      {
+        "timestamp": 1784500253,
+        "id": "53408",
+        "game": "rps",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784500267,
+        "id": "67284",
+        "game": "rps",
+        "bet": 10.0,
+        "result": "win",
+        "winnings": 20.0,
+        "profit": 10.0
+      },
+      {
+        "timestamp": 1784500384,
+        "id": "84722",
+        "game": "rps",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784500395,
+        "id": "95081",
+        "game": "rps",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784500403,
+        "id": "03387",
+        "game": "rps",
+        "bet": 10.0,
+        "result": "win",
+        "winnings": 20.0,
+        "profit": 10.0
+      },
+      {
+        "timestamp": 1784500414,
+        "id": "14414",
+        "game": "rps",
+        "bet": 10.0,
+        "result": "win",
+        "winnings": 20.0,
+        "profit": 10.0
+      },
+      {
+        "timestamp": 1784500446,
+        "id": "46414",
+        "game": "slots",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1784500454,
+        "id": "54919",
+        "game": "slots",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1784500464,
+        "id": "64696",
+        "game": "sixseven",
+        "bet": 20.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -20.0
+      },
+      {
+        "timestamp": 1784500541,
+        "id": "41908",
+        "game": "dice",
+        "bet": 50.0,
+        "result": "win",
+        "winnings": 96.0,
+        "profit": 46.0
+      },
+      {
+        "timestamp": 1784500580,
+        "id": "80394",
+        "game": "roulette",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1784500605,
+        "id": "05922",
+        "game": "roulette",
+        "bet": 200.0,
+        "result": "win",
+        "winnings": 600.0,
+        "profit": 400.0
+      },
+      {
+        "timestamp": 1784500643,
+        "id": "43244",
+        "game": "roulette",
+        "bet": 40.0,
+        "result": "win",
+        "winnings": 80.0,
+        "profit": 40.0
+      },
+      {
+        "timestamp": 1784500671,
+        "id": "71853",
+        "game": "roulette",
+        "bet": 200.0,
+        "result": "win",
+        "winnings": 600.0,
+        "profit": 400.0
+      },
+      {
+        "timestamp": 1784500737,
+        "id": "37754",
+        "game": "rr",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784500790,
+        "id": "90353",
+        "game": "rr",
+        "bet": 40.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -40.0
+      },
+      {
+        "timestamp": 1784500823,
+        "id": "23215",
+        "game": "rr",
+        "bet": 10.0,
+        "result": "win",
+        "winnings": 13.5,
+        "profit": 3.5
+      },
+      {
+        "timestamp": 1784500836,
+        "id": "36412",
+        "game": "rr",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784500887,
+        "id": "87467",
+        "game": "dice",
+        "bet": 300.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -300.0
+      },
+      {
+        "timestamp": 1784500953,
+        "id": "53820",
+        "game": "dice",
+        "bet": 600.0,
+        "result": "win",
+        "winnings": 1152.0,
+        "profit": 552.0
+      },
+      {
+        "timestamp": 1784501032,
+        "id": "32578",
+        "game": "dice",
+        "bet": 300.0,
+        "result": "win",
+        "winnings": 576.0,
+        "profit": 276.0
+      },
+      {
+        "timestamp": 1784501115,
+        "id": "15332",
+        "game": "darts",
+        "bet": 300.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -300.0
+      },
+      {
+        "timestamp": 1784501162,
+        "id": "62364",
+        "game": "darts",
+        "bet": 600.0,
+        "result": "win",
+        "winnings": 1152.0,
+        "profit": 552.0
+      },
+      {
+        "timestamp": 1784504011,
+        "id": "11265",
+        "game": "darts",
+        "bet": 240.75,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -240.75
+      },
+      {
+        "timestamp": 1784587527,
+        "id": "27182",
+        "game": "dice",
+        "bet": 90.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -90.0
+      },
+      {
+        "timestamp": 1784587702,
+        "id": "02663",
+        "game": "dice",
+        "bet": 20.0,
+        "result": "win",
+        "winnings": 38.4,
+        "profit": 18.4
+      },
+      {
+        "timestamp": 1784653429,
+        "id": "29783",
+        "game": "dice",
+        "bet": 20.0,
+        "result": "win",
+        "winnings": 38.4,
+        "profit": 18.4
+      },
+      {
+        "timestamp": 1784653452,
+        "id": "52946",
+        "game": "sixseven",
+        "bet": 20.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -20.0
+      },
+      {
+        "timestamp": 1784653497,
+        "id": "97341",
+        "game": "dice",
+        "bet": 50.0,
+        "result": "win",
+        "winnings": 96.0,
+        "profit": 46.0
+      },
+      {
+        "timestamp": 1784724721,
+        "id": "21754",
+        "game": "darts",
+        "bet": 157.8,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -157.8
+      },
+      {
+        "timestamp": 1784724909,
+        "id": "09556",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784724929,
+        "id": "29219",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784724944,
+        "id": "44214",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784724950,
+        "id": "50452",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784724953,
+        "id": "53954",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784724963,
+        "id": "63024",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784724967,
+        "id": "67489",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784724972,
+        "id": "72861",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784725008,
+        "id": "08328",
+        "game": "rps",
+        "bet": 20.0,
+        "result": "win",
+        "winnings": 40.0,
+        "profit": 20.0
+      },
+      {
+        "timestamp": 1784725064,
+        "id": "64664",
+        "game": "rps",
+        "bet": 30.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -30.0
+      },
+      {
+        "timestamp": 1784725072,
+        "id": "72569",
+        "game": "rps",
+        "bet": 30.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -30.0
+      },
+      {
+        "timestamp": 1784725079,
+        "id": "79853",
+        "game": "rps",
+        "bet": 40.0,
+        "result": "win",
+        "winnings": 80.0,
+        "profit": 40.0
+      },
+      {
+        "timestamp": 1784725091,
+        "id": "91574",
+        "game": "rps",
+        "bet": 40.0,
+        "result": "win",
+        "winnings": 80.0,
+        "profit": 40.0
+      },
+      {
+        "timestamp": 1784725102,
+        "id": "02876",
+        "game": "rps",
+        "bet": 50.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -50.0
+      },
+      {
+        "timestamp": 1784725110,
+        "id": "10975",
+        "game": "rps",
+        "bet": 50.0,
+        "result": "win",
+        "winnings": 100.0,
+        "profit": 50.0
+      },
+      {
+        "timestamp": 1784725135,
+        "id": "35695",
+        "game": "rps",
+        "bet": 30.0,
+        "result": "win",
+        "winnings": 60.0,
+        "profit": 30.0
+      },
+      {
+        "timestamp": 1784725683,
+        "id": "83015",
+        "game": "rps",
+        "bet": 20.0,
+        "result": "win",
+        "winnings": 40.0,
+        "profit": 20.0
+      },
+      {
+        "timestamp": 1784725790,
+        "id": "90913",
+        "game": "rps",
+        "bet": 50.0,
+        "result": "win",
+        "winnings": 100.0,
+        "profit": 50.0
+      },
+      {
+        "timestamp": 1784725800,
+        "id": "00110",
+        "game": "rps",
+        "bet": 30.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -30.0
+      },
+      {
+        "timestamp": 1784725815,
+        "id": "15406",
+        "game": "rps",
+        "bet": 80.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -80.0
+      },
+      {
+        "timestamp": 1784725823,
+        "id": "23546",
+        "game": "rps",
+        "bet": 160.0,
+        "result": "win",
+        "winnings": 320.0,
+        "profit": 160.0
+      },
+      {
+        "timestamp": 1784725858,
+        "id": "58874",
+        "game": "rps",
+        "bet": 85.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -85.0
+      },
+      {
+        "timestamp": 1784725871,
+        "id": "71084",
+        "game": "rps",
+        "bet": 169.0,
+        "result": "win",
+        "winnings": 338.0,
+        "profit": 169.0
+      },
+      {
+        "timestamp": 1784725883,
+        "id": "83096",
+        "game": "rps",
+        "bet": 60.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -60.0
+      },
+      {
+        "timestamp": 1784725890,
+        "id": "90617",
+        "game": "rps",
+        "bet": 120.0,
+        "result": "win",
+        "winnings": 240.0,
+        "profit": 120.0
+      },
+      {
+        "timestamp": 1784726154,
+        "id": "54075",
+        "game": "rps",
+        "bet": 69.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -69.0
+      },
+      {
+        "timestamp": 1784726165,
+        "id": "65209",
+        "game": "rps",
+        "bet": 90.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -90.0
+      },
+      {
+        "timestamp": 1784726173,
+        "id": "73651",
+        "game": "rps",
+        "bet": 200.0,
+        "result": "win",
+        "winnings": 400.0,
+        "profit": 200.0
+      },
+      {
+        "timestamp": 1784726186,
+        "id": "86345",
+        "game": "rps",
+        "bet": 60.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -60.0
+      },
+      {
+        "timestamp": 1784726227,
+        "id": "27668",
+        "game": "rps",
+        "bet": 99.0,
+        "result": "win",
+        "winnings": 198.0,
+        "profit": 99.0
+      },
+      {
+        "timestamp": 1784726241,
+        "id": "41751",
+        "game": "rps",
+        "bet": 98.0,
+        "result": "win",
+        "winnings": 196.0,
+        "profit": 98.0
+      },
+      {
+        "timestamp": 1784726260,
+        "id": "60326",
+        "game": "rps",
+        "bet": 99.0,
+        "result": "win",
+        "winnings": 198.0,
+        "profit": 99.0
+      },
+      {
+        "timestamp": 1784726492,
+        "id": "92306",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784726496,
+        "id": "96659",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784726499,
+        "id": "99920",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784726503,
+        "id": "03171",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784726506,
+        "id": "06105",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784726509,
+        "id": "09015",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784726513,
+        "id": "13398",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784726516,
+        "id": "16774",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784726524,
+        "id": "24964",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784726525,
+        "id": "25570",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784726526,
+        "id": "26309",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784726526,
+        "id": "26488",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784726526,
+        "id": "26742",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784726533,
+        "id": "33305",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "win",
+        "winnings": 108.0,
+        "profit": 98.0
+      },
+      {
+        "timestamp": 1784726625,
+        "id": "25800",
+        "game": "dice",
+        "bet": 99.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -99.0
+      },
+      {
+        "timestamp": 1784727123,
+        "id": "23451",
+        "game": "cashout",
+        "bet": 20.0,
+        "result": "cashout",
+        "winnings": 7.0,
+        "profit": -20.0
+      },
+      {
+        "timestamp": 1784734983,
+        "id": "83113",
+        "game": "darts",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784735035,
+        "id": "35201",
+        "game": "predict",
+        "bet": 200.0,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -200.0
+      },
+      {
+        "timestamp": 1784751476,
+        "id": "76450",
+        "game": "dice",
+        "bet": 4.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -4.0
+      },
+      {
+        "timestamp": 1784751633,
+        "id": "33222",
+        "game": "darts",
+        "bet": 300.0,
+        "result": "win",
+        "winnings": 576.0,
+        "profit": 276.0
+      },
+      {
+        "timestamp": 1785013246,
+        "id": "46646",
+        "game": "dice",
+        "bet": 30.0,
+        "result": "win",
+        "winnings": 57.6,
+        "profit": 27.6
+      },
+      {
+        "timestamp": 1785166675,
+        "id": "75112",
+        "game": "predict",
+        "bet": 30.0,
+        "result": "win",
+        "winnings": 57.0,
+        "profit": 27.0
+      },
+      {
+        "timestamp": 1785520051,
+        "id": "51229",
+        "game": "dice",
+        "bet": 300.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -300.0
+      },
+      {
+        "timestamp": 1785520090,
+        "id": "90393",
+        "game": "dice",
+        "bet": 300.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -300.0
+      },
+      {
+        "timestamp": 1785520132,
+        "id": "32547",
+        "game": "dice",
+        "bet": 300.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -300.0
+      },
+      {
+        "timestamp": 1785520259,
+        "id": "59865",
+        "game": "darts",
+        "bet": 300.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -300.0
+      },
+      {
+        "timestamp": 1785520650,
+        "id": "50472",
+        "game": "dice",
+        "bet": 36.6,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -36.6
+      }
+    ],
+    "6507885059": [
+      {
+        "timestamp": 1784003287,
+        "id": "87043",
+        "game": "dice",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784010126,
+        "id": "26126",
+        "game": "soccer",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784010191,
+        "id": "91286",
+        "game": "predict",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784010270,
+        "id": "70600",
+        "game": "roulette",
+        "bet": 2.5,
+        "result": "win",
+        "winnings": 5.0,
+        "profit": 2.5
+      },
+      {
+        "timestamp": 1784011568,
+        "id": "68295",
+        "game": "predict",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784012071,
+        "id": "71579",
+        "game": "roulette",
+        "bet": 2.7,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -2.7
+      },
+      {
+        "timestamp": 1784012134,
+        "id": "34774",
+        "game": "predict",
+        "bet": 7.1,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -7.1
+      },
+      {
+        "timestamp": 1784261366,
+        "id": "66778",
+        "game": "soccer",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784261412,
+        "id": "12288",
+        "game": "dice",
+        "bet": 4.0,
+        "result": "win",
+        "winnings": 7.68,
+        "profit": 3.6799999999999997
+      },
+      {
+        "timestamp": 1784261618,
+        "id": "18602",
+        "game": "limbo",
+        "bet": 3.0,
+        "result": "win",
+        "winnings": 9.0,
+        "profit": 6.0
+      },
+      {
+        "timestamp": 1784263997,
+        "id": "97192",
+        "game": "sicbo",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 2.0,
+        "profit": 1.0
+      },
+      {
+        "timestamp": 1784264013,
+        "id": "13865",
+        "game": "sicbo",
+        "bet": 2.0,
+        "result": "win",
+        "winnings": 4.0,
+        "profit": 2.0
+      },
+      {
+        "timestamp": 1784264020,
+        "id": "20951",
+        "game": "sicbo",
+        "bet": 4.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -4.0
+      },
+      {
+        "timestamp": 1784264029,
+        "id": "29662",
+        "game": "sicbo",
+        "bet": 8.0,
+        "result": "win",
+        "winnings": 16.0,
+        "profit": 8.0
+      },
+      {
+        "timestamp": 1784264096,
+        "id": "96945",
+        "game": "basketball",
+        "bet": 3.0,
+        "result": "win",
+        "winnings": 5.76,
+        "profit": 2.76
+      },
+      {
+        "timestamp": 1784264120,
+        "id": "20151",
+        "game": "basketball",
+        "bet": 6.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -6.0
+      },
+      {
+        "timestamp": 1784264152,
+        "id": "52891",
+        "game": "sicbo",
+        "bet": 7.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -7.0
+      },
+      {
+        "timestamp": 1784264159,
+        "id": "59146",
+        "game": "sicbo",
+        "bet": 6.0,
+        "result": "win",
+        "winnings": 12.0,
+        "profit": 6.0
+      },
+      {
+        "timestamp": 1784264180,
+        "id": "80098",
+        "game": "sicbo",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 2.0,
+        "profit": 1.0
+      },
+      {
+        "timestamp": 1784264246,
+        "id": "46257",
+        "game": "hilo",
+        "bet": 4.0,
+        "result": "loss_level_0",
+        "winnings": 0,
+        "profit": -4.0
+      },
+      {
+        "timestamp": 1784264261,
+        "id": "61196",
+        "game": "hilo",
+        "bet": 4.0,
+        "result": "loss_level_0",
+        "winnings": 0,
+        "profit": -4.0
+      },
+      {
+        "timestamp": 1784264281,
+        "id": "81255",
+        "game": "sicbo",
+        "bet": 8.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -8.0
+      },
+      {
+        "timestamp": 1784264295,
+        "id": "95861",
+        "game": "sicbo",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784498496,
+        "id": "96674",
+        "game": "sicbo",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 2.0,
+        "profit": 1.0
+      },
+      {
+        "timestamp": 1784498512,
+        "id": "12784",
+        "game": "sicbo",
+        "bet": 2.5,
+        "result": "win",
+        "winnings": 5.0,
+        "profit": 2.5
+      },
+      {
+        "timestamp": 1784517096,
+        "id": "96872",
+        "game": "sicbo",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -5.0
+      }
+    ],
+    "7113807703": [
+      {
+        "timestamp": 1784004547,
+        "id": "47484",
+        "game": "dice",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 1.92,
+        "profit": 0.9199999999999999
+      },
+      {
+        "timestamp": 1784004691,
+        "id": "91393",
+        "game": "dice",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784009114,
+        "id": "14198",
+        "game": "dice",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784011252,
+        "id": "52675",
+        "game": "darts",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 1.92,
+        "profit": 0.9199999999999999
+      },
+      {
+        "timestamp": 1784011263,
+        "id": "63715",
+        "game": "darts",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784498596,
+        "id": "96729",
+        "game": "sicbo",
+        "bet": 2.1,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -2.1
+      }
+    ],
+    "8295319474": [
+      {
+        "timestamp": 1784006964,
+        "id": "64795",
+        "game": "soccer",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1784007003,
+        "id": "03987",
+        "game": "sixseven",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784007062,
+        "id": "62991",
+        "game": "darts",
+        "bet": 3.0,
+        "result": "win",
+        "winnings": 5.76,
+        "profit": 2.76
+      },
+      {
+        "timestamp": 1784007143,
+        "id": "43162",
+        "game": "dice",
+        "bet": 5.0,
+        "result": "win",
+        "winnings": 9.6,
+        "profit": 4.6
+      },
+      {
+        "timestamp": 1784007189,
+        "id": "89440",
+        "game": "hilo",
+        "bet": 1.0,
+        "result": "loss_level_2",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784007277,
+        "id": "77750",
+        "game": "darts",
+        "bet": 3.0,
+        "result": "win",
+        "winnings": 5.76,
+        "profit": 2.76
+      },
+      {
+        "timestamp": 1784008134,
+        "id": "34153",
+        "game": "predict",
+        "bet": 2.12,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -2.12
+      },
+      {
+        "timestamp": 1784009027,
+        "id": "27776",
+        "game": "dice",
+        "bet": 2.0,
+        "result": "win",
+        "winnings": 3.84,
+        "profit": 1.8399999999999999
+      },
+      {
+        "timestamp": 1784009184,
+        "id": "84038",
+        "game": "dice",
+        "bet": 20.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -20.0
+      },
+      {
+        "timestamp": 1784009214,
+        "id": "14654",
+        "game": "darts",
+        "bet": 5.56,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -5.56
+      },
+      {
+        "timestamp": 1784009532,
+        "id": "32383",
+        "game": "cashout",
+        "bet": 18.0,
+        "result": "cashout",
+        "winnings": 3.0,
+        "profit": -18.0
+      },
+      {
+        "timestamp": 1784009629,
+        "id": "29825",
+        "game": "cashout",
+        "bet": 3.0,
+        "result": "cashout",
+        "winnings": 1.05,
+        "profit": -3.0
+      },
+      {
+        "timestamp": 1784009702,
+        "id": "02963",
+        "game": "predict",
+        "bet": 2.99,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -2.99
+      },
+      {
+        "timestamp": 1784090899,
+        "id": "99144",
+        "game": "dice",
+        "bet": 5.0,
+        "result": "win",
+        "winnings": 9.6,
+        "profit": 4.6
+      },
+      {
+        "timestamp": 1784090958,
+        "id": "58792",
+        "game": "basketball",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784090983,
+        "id": "83484",
+        "game": "roulette",
+        "bet": 5.0,
+        "result": "win",
+        "winnings": 15.0,
+        "profit": 10.0
+      },
+      {
+        "timestamp": 1784091118,
+        "id": "18131",
+        "game": "dice",
+        "bet": 8.0,
+        "result": "win",
+        "winnings": 15.36,
+        "profit": 7.359999999999999
+      },
+      {
+        "timestamp": 1784091150,
+        "id": "50323",
+        "game": "sixseven",
+        "bet": 3.0,
+        "result": "win",
+        "winnings": 32.4,
+        "profit": 29.4
+      },
+      {
+        "timestamp": 1784091313,
+        "id": "13604",
+        "game": "predict",
+        "bet": 35.0,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -35.0
+      },
+      {
+        "timestamp": 1784091472,
+        "id": "72361",
+        "game": "dice",
+        "bet": 4.0,
+        "result": "win",
+        "winnings": 7.68,
+        "profit": 3.6799999999999997
+      },
+      {
+        "timestamp": 1784091533,
+        "id": "33432",
+        "game": "rr",
+        "bet": 4.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -4.0
+      },
+      {
+        "timestamp": 1784091546,
+        "id": "46357",
+        "game": "sixseven",
+        "bet": 3.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -3.0
+      },
+      {
+        "timestamp": 1784091550,
+        "id": "50478",
+        "game": "sixseven",
+        "bet": 3.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -3.0
+      },
+      {
+        "timestamp": 1784091553,
+        "id": "53754",
+        "game": "sixseven",
+        "bet": 3.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -3.0
+      },
+      {
+        "timestamp": 1784091557,
+        "id": "57301",
+        "game": "sixseven",
+        "bet": 3.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -3.0
+      },
+      {
+        "timestamp": 1784091560,
+        "id": "60466",
+        "game": "sixseven",
+        "bet": 3.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -3.0
+      },
+      {
+        "timestamp": 1784091563,
+        "id": "63677",
+        "game": "sixseven",
+        "bet": 3.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -3.0
+      },
+      {
+        "timestamp": 1784091566,
+        "id": "66535",
+        "game": "sixseven",
+        "bet": 3.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -3.0
+      },
+      {
+        "timestamp": 1784091569,
+        "id": "69498",
+        "game": "sixseven",
+        "bet": 3.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -3.0
+      },
+      {
+        "timestamp": 1784091572,
+        "id": "72655",
+        "game": "sixseven",
+        "bet": 3.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -3.0
+      },
+      {
+        "timestamp": 1784092033,
+        "id": "33221",
+        "game": "cashout",
+        "bet": 20.0,
+        "result": "cashout",
+        "winnings": 2.0,
+        "profit": -20.0
+      },
+      {
+        "timestamp": 1784092108,
+        "id": "08332",
+        "game": "cashout",
+        "bet": 32.68,
+        "result": "cashout",
+        "winnings": 11.44,
+        "profit": -32.68
+      },
+      {
+        "timestamp": 1784092319,
+        "id": "19960",
+        "game": "dice",
+        "bet": 11.44,
+        "result": "win",
+        "winnings": 21.96,
+        "profit": 10.520000000000001
+      },
+      {
+        "timestamp": 1784099649,
+        "id": "49135",
+        "game": "dice",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1784103175,
+        "id": "75023",
+        "game": "predict",
+        "bet": 31.22,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -31.22
+      },
+      {
+        "timestamp": 1784253282,
+        "id": "82754",
+        "game": "dice",
+        "bet": 35.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -35.0
+      },
+      {
+        "timestamp": 1784253416,
+        "id": "16840",
+        "game": "limbo",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 2.0,
+        "profit": 1.0
+      },
+      {
+        "timestamp": 1784253430,
+        "id": "30510",
+        "game": "limbo",
+        "bet": 2.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -2.0
+      },
+      {
+        "timestamp": 1784253444,
+        "id": "44877",
+        "game": "limbo",
+        "bet": 2.0,
+        "result": "win",
+        "winnings": 4.0,
+        "profit": 2.0
+      },
+      {
+        "timestamp": 1784253505,
+        "id": "05354",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784253596,
+        "id": "96470",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784253600,
+        "id": "00670",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784253603,
+        "id": "03692",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784253608,
+        "id": "08683",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784253672,
+        "id": "72527",
+        "game": "hilo",
+        "bet": 10.0,
+        "result": "cashout_1.25",
+        "winnings": 12.54,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784303046,
+        "id": "46804",
+        "game": "dice",
+        "bet": 29.0,
+        "result": "win",
+        "winnings": 55.68,
+        "profit": 26.68
+      },
+      {
+        "timestamp": 1784303267,
+        "id": "67989",
+        "game": "predict",
+        "bet": 2.0,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -2.0
+      },
+      {
+        "timestamp": 1784321164,
+        "id": "64769",
+        "game": "dice",
+        "bet": 10.0,
+        "result": "win",
+        "winnings": 19.2,
+        "profit": 9.2
+      },
+      {
+        "timestamp": 1784321378,
+        "id": "78141",
+        "game": "dice",
+        "bet": 20.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -20.0
+      },
+      {
+        "timestamp": 1784451673,
+        "id": "73444",
+        "game": "dice",
+        "bet": 135.4345,
+        "result": "win",
+        "winnings": 260.03,
+        "profit": 124.59549999999996
+      },
+      {
+        "timestamp": 1784535619,
+        "id": "19716",
+        "game": "dice",
+        "bet": 265.58555556,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -265.58555556
+      },
+      {
+        "timestamp": 1784540132,
+        "id": "32342",
+        "game": "dice",
+        "bet": 7.0707,
+        "result": "win",
+        "winnings": 13.58,
+        "profit": 6.5093
+      },
+      {
+        "timestamp": 1784540202,
+        "id": "02369",
+        "game": "darts",
+        "bet": 13.58,
+        "result": "win",
+        "winnings": 26.07,
+        "profit": 12.49
+      },
+      {
+        "timestamp": 1784540298,
+        "id": "98430",
+        "game": "basketball",
+        "bet": 26.07,
+        "result": "win",
+        "winnings": 50.05,
+        "profit": 23.979999999999997
+      },
+      {
+        "timestamp": 1784540409,
+        "id": "09140",
+        "game": "dice",
+        "bet": 50.05,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -50.05
+      },
+      {
+        "timestamp": 1784540471,
+        "id": "71119",
+        "game": "predict",
+        "bet": 2.0,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -2.0
+      },
+      {
+        "timestamp": 1784588947,
+        "id": "47714",
+        "game": "coinflip",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784666113,
+        "id": "13731",
+        "game": "dice",
+        "bet": 5.0,
+        "result": "win",
+        "winnings": 9.6,
+        "profit": 4.6
+      },
+      {
+        "timestamp": 1784666312,
+        "id": "12187",
+        "game": "dice",
+        "bet": 80.2,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -80.2
+      },
+      {
+        "timestamp": 1784666883,
+        "id": "83315",
+        "game": "dice",
+        "bet": 201.7,
+        "result": "win",
+        "winnings": 387.26,
+        "profit": 185.56
+      },
+      {
+        "timestamp": 1784724299,
+        "id": "99917",
+        "game": "dice",
+        "bet": 200.0,
+        "result": "win",
+        "winnings": 384.0,
+        "profit": 184.0
+      },
+      {
+        "timestamp": 1784724331,
+        "id": "31873",
+        "game": "sixseven",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1784724349,
+        "id": "49064",
+        "game": "sixseven",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1784724360,
+        "id": "60929",
+        "game": "sixseven",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1784724395,
+        "id": "95011",
+        "game": "predict",
+        "bet": 30.0,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -30.0
+      },
+      {
+        "timestamp": 1785521672,
+        "id": "72154",
+        "game": "blackjack",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1785521685,
+        "id": "85755",
+        "game": "blackjack",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1785521696,
+        "id": "96290",
+        "game": "blackjack",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1785521708,
+        "id": "08911",
+        "game": "blackjack",
+        "bet": 20.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -20.0
+      },
+      {
+        "timestamp": 1785523569,
+        "id": "69404",
+        "game": "dice",
+        "bet": 6.26,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -6.26
+      },
+      {
+        "timestamp": 1785526000,
+        "id": "00106",
+        "game": "dice_pvp",
+        "bet": 80.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -80.0
+      },
+      {
+        "timestamp": 1785526096,
+        "id": "96456",
+        "game": "dice_pvp",
+        "bet": 149.9,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -149.9
+      },
+      {
+        "timestamp": 1785526263,
+        "id": "63508",
+        "game": "dice_pvp",
+        "bet": 100.0,
+        "result": "win",
+        "winnings": 192.0,
+        "profit": 92.0
+      },
+      {
+        "timestamp": 1785526501,
+        "id": "01524",
+        "game": "dice_pvp",
+        "bet": 200.0,
+        "result": "win",
+        "winnings": 384.0,
+        "profit": 184.0
+      },
+      {
+        "timestamp": 1785526583,
+        "id": "83898",
+        "game": "dice",
+        "bet": 70.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -70.0
+      },
+      {
+        "timestamp": 1785526610,
+        "id": "10097",
+        "game": "dice",
+        "bet": 70.0,
+        "result": "win",
+        "winnings": 134.4,
+        "profit": 64.4
+      },
+      {
+        "timestamp": 1785526870,
+        "id": "70542",
+        "game": "dice",
+        "bet": 100.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -100.0
+      },
+      {
+        "timestamp": 1785527489,
+        "id": "89574",
+        "game": "predict",
+        "bet": 5.0,
+        "result": "win",
+        "winnings": 9.5,
+        "profit": 4.5
+      },
+      {
+        "timestamp": 1785527823,
+        "id": "23339",
+        "game": "tower",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1785527830,
+        "id": "30645",
+        "game": "tower",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1785527839,
+        "id": "39238",
+        "game": "tower",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1785527845,
+        "id": "45350",
+        "game": "tower",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1785527852,
+        "id": "52925",
+        "game": "tower",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1785527856,
+        "id": "56461",
+        "game": "tower",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1785528466,
+        "id": "66046",
+        "game": "dice",
+        "bet": 200.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -200.0
+      },
+      {
+        "timestamp": 1785528509,
+        "id": "09759",
+        "game": "dice",
+        "bet": 149.9,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -149.9
+      },
+      {
+        "timestamp": 1785528565,
+        "id": "65346",
+        "game": "blackjack",
+        "bet": 40.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -40.0
+      },
+      {
+        "timestamp": 1785528611,
+        "id": "11626",
+        "game": "blackjack",
+        "bet": 40.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -40.0
+      },
+      {
+        "timestamp": 1785528672,
+        "id": "72771",
+        "game": "blackjack",
+        "bet": 20.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -20.0
+      },
+      {
+        "timestamp": 1785528702,
+        "id": "02273",
+        "game": "blackjack",
+        "bet": 19.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -19.0
+      },
+      {
+        "timestamp": 1785528716,
+        "id": "16288",
+        "game": "blackjack",
+        "bet": 20.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -20.0
+      },
+      {
+        "timestamp": 1785528738,
+        "id": "38505",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528749,
+        "id": "49202",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528762,
+        "id": "62982",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "win",
+        "winnings": 108.0,
+        "profit": 98.0
+      },
+      {
+        "timestamp": 1785528777,
+        "id": "77763",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528782,
+        "id": "82165",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528786,
+        "id": "86061",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528789,
+        "id": "89039",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528792,
+        "id": "92813",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528796,
+        "id": "96133",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528799,
+        "id": "99249",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528802,
+        "id": "02241",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528805,
+        "id": "05212",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528808,
+        "id": "08804",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528812,
+        "id": "12314",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528815,
+        "id": "15898",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528818,
+        "id": "18581",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528821,
+        "id": "21557",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528825,
+        "id": "25128",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528829,
+        "id": "29447",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528832,
+        "id": "32548",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528835,
+        "id": "35343",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528838,
+        "id": "38230",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528841,
+        "id": "41109",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528843,
+        "id": "43643",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528847,
+        "id": "47195",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528848,
+        "id": "48524",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528851,
+        "id": "51260",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528851,
+        "id": "51793",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528854,
+        "id": "54927",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528855,
+        "id": "55609",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528856,
+        "id": "56418",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528859,
+        "id": "59738",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528860,
+        "id": "60083",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528860,
+        "id": "60273",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528860,
+        "id": "60902",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528861,
+        "id": "61096",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528865,
+        "id": "65234",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528865,
+        "id": "65695",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528865,
+        "id": "65725",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528866,
+        "id": "66144",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528866,
+        "id": "66336",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528870,
+        "id": "70941",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528873,
+        "id": "73978",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528874,
+        "id": "74626",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528874,
+        "id": "74898",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528875,
+        "id": "75087",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785528878,
+        "id": "78150",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1785531271,
+        "id": "71776",
+        "game": "dice",
+        "bet": 20.0,
+        "result": "win",
+        "winnings": 38.4,
+        "profit": 18.4
+      }
+    ],
+    "7204920399": [],
+    "1780038976": [],
+    "8951941404": [
+      {
+        "timestamp": 1784102269,
+        "id": "69872",
+        "game": "dice",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      }
+    ],
+    "6802588166": [
+      {
+        "timestamp": 1784137327,
+        "id": "27328",
+        "game": "dice",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 1.92,
+        "profit": 0.9199999999999999
+      },
+      {
+        "timestamp": 1784137352,
+        "id": "52411",
+        "game": "dice",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784137375,
+        "id": "75969",
+        "game": "dice",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784137392,
+        "id": "92671",
+        "game": "dice",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 1.92,
+        "profit": 0.9199999999999999
+      },
+      {
+        "timestamp": 1784137413,
+        "id": "13597",
+        "game": "dice",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 1.92,
+        "profit": 0.9199999999999999
+      }
+    ],
+    "8079647641": [
+      {
+        "timestamp": 1784253423,
+        "id": "23024",
+        "game": "limbo",
+        "bet": 2.0,
+        "result": "win",
+        "winnings": 2.66,
+        "profit": 0.6600000000000001
+      },
+      {
+        "timestamp": 1784253514,
+        "id": "14985",
+        "game": "blackjack",
+        "bet": 1.0373041436223933,
+        "result": "win",
+        "winnings": 2.07,
+        "profit": 1.0326958563776065
+      },
+      {
+        "timestamp": 1784253531,
+        "id": "31446",
+        "game": "blackjack",
+        "bet": 1.0373041436223933,
+        "result": "win",
+        "winnings": 2.07,
+        "profit": 1.0326958563776065
+      },
+      {
+        "timestamp": 1784253638,
+        "id": "38650",
+        "game": "limbo",
+        "bet": 4.72,
+        "result": "win",
+        "winnings": 6.2776,
+        "profit": 1.5575999999999999
+      },
+      {
+        "timestamp": 1784253669,
+        "id": "69243",
+        "game": "blackjack",
+        "bet": 2.0746082872447866,
+        "result": "push",
+        "winnings": 2.0746082872447866,
+        "profit": -2.0746082872447866
+      },
+      {
+        "timestamp": 1784253762,
+        "id": "62252",
+        "game": "blackjack",
+        "bet": 2.0746082872447866,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -2.0746082872447866
+      },
+      {
+        "timestamp": 1784253781,
+        "id": "81529",
+        "game": "blackjack",
+        "bet": 4.190708740234469,
+        "result": "win",
+        "winnings": 8.38,
+        "profit": 4.189291259765532
+      },
+      {
+        "timestamp": 1784253794,
+        "id": "94633",
+        "game": "blackjack",
+        "bet": 2.0746082872447866,
+        "result": "push",
+        "winnings": 2.0746082872447866,
+        "profit": -2.0746082872447866
+      },
+      {
+        "timestamp": 1784253880,
+        "id": "80514",
+        "game": "dice",
+        "bet": 2.0746082872447866,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -2.0746082872447866
+      },
+      {
+        "timestamp": 1784253902,
+        "id": "02587",
+        "game": "blackjack",
+        "bet": 5.186520718111966,
+        "result": "win",
+        "winnings": 10.37,
+        "profit": 5.183479281888033
+      }
+    ],
+    "6116592966": [
+      {
+        "timestamp": 1784254391,
+        "id": "91322",
+        "game": "predict",
+        "bet": 30.0,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -30.0
+      },
+      {
+        "timestamp": 1784254410,
+        "id": "10832",
+        "game": "blackjack",
+        "bet": 50.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -50.0
+      },
+      {
+        "timestamp": 1784254423,
+        "id": "23619",
+        "game": "blackjack",
+        "bet": 50.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -50.0
+      },
+      {
+        "timestamp": 1784254435,
+        "id": "35776",
+        "game": "blackjack",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784254443,
+        "id": "43888",
+        "game": "blackjack",
+        "bet": 10.0,
+        "result": "win",
+        "winnings": 20.0,
+        "profit": 10.0
+      },
+      {
+        "timestamp": 1784254456,
+        "id": "56317",
+        "game": "blackjack",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784254464,
+        "id": "64700",
+        "game": "blackjack",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784256716,
+        "id": "16144",
+        "game": "dice",
+        "bet": 120.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -120.0
+      },
+      {
+        "timestamp": 1784256742,
+        "id": "42521",
+        "game": "predict",
+        "bet": 40.0,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -40.0
+      },
+      {
+        "timestamp": 1784256755,
+        "id": "55450",
+        "game": "blackjack",
+        "bet": 40.0,
+        "result": "win",
+        "winnings": 80.0,
+        "profit": 40.0
+      },
+      {
+        "timestamp": 1784256762,
+        "id": "62630",
+        "game": "blackjack",
+        "bet": 40.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -40.0
+      },
+      {
+        "timestamp": 1784256771,
+        "id": "71000",
+        "game": "blackjack",
+        "bet": 40.0,
+        "result": "win",
+        "winnings": 80.0,
+        "profit": 40.0
+      },
+      {
+        "timestamp": 1784256780,
+        "id": "80325",
+        "game": "blackjack",
+        "bet": 40.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -40.0
+      },
+      {
+        "timestamp": 1784256791,
+        "id": "91545",
+        "game": "blackjack",
+        "bet": 40.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -40.0
+      },
+      {
+        "timestamp": 1784262051,
+        "id": "51960",
+        "game": "predict",
+        "bet": 2.5,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -2.5
+      }
+    ],
+    "7994429864": [
+      {
+        "timestamp": 1784256583,
+        "id": "83883",
+        "game": "blackjack",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784451869,
+        "id": "69784",
+        "game": "blackjack",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 2.0,
+        "profit": 1.0
+      },
+      {
+        "timestamp": 1784451934,
+        "id": "34063",
+        "game": "blackjack",
+        "bet": 3.5,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -3.5
+      }
+    ],
+    "8937539667": [
+      {
+        "timestamp": 1784262159,
+        "id": "59456",
+        "game": "roulette",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 2.0,
+        "profit": 1.0
+      },
+      {
+        "timestamp": 1784262182,
+        "id": "82176",
+        "game": "limbo",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 1.4,
+        "profit": 0.3999999999999999
+      },
+      {
+        "timestamp": 1784262209,
+        "id": "09789",
+        "game": "limbo",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 1.3,
+        "profit": 0.30000000000000004
+      },
+      {
+        "timestamp": 1784262230,
+        "id": "30645",
+        "game": "limbo",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 1.4,
+        "profit": 0.3999999999999999
+      },
+      {
+        "timestamp": 1784262259,
+        "id": "59845",
+        "game": "roulette",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784262271,
+        "id": "71285",
+        "game": "limbo",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 2.0,
+        "profit": 1.0
+      },
+      {
+        "timestamp": 1784262274,
+        "id": "74828",
+        "game": "limbo",
+        "bet": 1.5,
+        "result": "win",
+        "winnings": 3.0,
+        "profit": 1.5
+      },
+      {
+        "timestamp": 1784262377,
+        "id": "77994",
+        "game": "roulette",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784262388,
+        "id": "88503",
+        "game": "limbo",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 1.1,
+        "profit": 0.10000000000000009
+      },
+      {
+        "timestamp": 1784262396,
+        "id": "96640",
+        "game": "limbo",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 1.5,
+        "profit": 0.5
+      },
+      {
+        "timestamp": 1784262404,
+        "id": "04120",
+        "game": "limbo",
+        "bet": 1.3,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.3
+      },
+      {
+        "timestamp": 1784262411,
+        "id": "11431",
+        "game": "limbo",
+        "bet": 1.6,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.6
+      },
+      {
+        "timestamp": 1784262442,
+        "id": "42839",
+        "game": "roulette",
+        "bet": 2.0,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -2.0
+      }
+    ],
+    "8839955120": [
+      {
+        "timestamp": 1784301105,
+        "id": "05802",
+        "game": "dice",
+        "bet": 3.0,
+        "result": "win",
+        "winnings": 5.76,
+        "profit": 2.76
+      },
+      {
+        "timestamp": 1784306098,
+        "id": "98462",
+        "game": "dice",
+        "bet": 20.0,
+        "result": "win",
+        "winnings": 38.4,
+        "profit": 18.4
+      },
+      {
+        "timestamp": 1784306151,
+        "id": "51860",
+        "game": "darts",
+        "bet": 45.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -45.0
+      },
+      {
+        "timestamp": 1784306280,
+        "id": "80410",
+        "game": "darts",
+        "bet": 51.66,
+        "result": "win",
+        "winnings": 99.19,
+        "profit": 47.53
+      },
+      {
+        "timestamp": 1784306313,
+        "id": "13287",
+        "game": "rr",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1784314922,
+        "id": "22643",
+        "game": "dice",
+        "bet": 10.0,
+        "result": "win",
+        "winnings": 19.2,
+        "profit": 9.2
+      },
+      {
+        "timestamp": 1784451373,
+        "id": "73941",
+        "game": "dice",
+        "bet": 103.39,
+        "result": "win",
+        "winnings": 198.51,
+        "profit": 95.11999999999999
+      },
+      {
+        "timestamp": 1784489288,
+        "id": "88085",
+        "game": "dice",
+        "bet": 25.0,
+        "result": "win",
+        "winnings": 48.0,
+        "profit": 23.0
+      },
+      {
+        "timestamp": 1784494159,
+        "id": "59796",
+        "game": "dice",
+        "bet": 5.0,
+        "result": "win",
+        "winnings": 9.6,
+        "profit": 4.6
+      },
+      {
+        "timestamp": 1784494203,
+        "id": "03075",
+        "game": "darts",
+        "bet": 9.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -9.0
+      },
+      {
+        "timestamp": 1784494218,
+        "id": "18342",
+        "game": "darts",
+        "bet": 18.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -18.0
+      },
+      {
+        "timestamp": 1784494269,
+        "id": "69381",
+        "game": "dice",
+        "bet": 2.0,
+        "result": "win",
+        "winnings": 3.84,
+        "profit": 1.8399999999999999
+      },
+      {
+        "timestamp": 1784494587,
+        "id": "87964",
+        "game": "dice",
+        "bet": 50.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -50.0
+      },
+      {
+        "timestamp": 1784494632,
+        "id": "32992",
+        "game": "darts",
+        "bet": 65.0,
+        "result": "win",
+        "winnings": 124.8,
+        "profit": 59.8
+      },
+      {
+        "timestamp": 1784494686,
+        "id": "86174",
+        "game": "basketball",
+        "bet": 2.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -2.0
+      },
+      {
+        "timestamp": 1784494943,
+        "id": "43542",
+        "game": "darts",
+        "bet": 20.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -20.0
+      },
+      {
+        "timestamp": 1784494993,
+        "id": "93521",
+        "game": "dice",
+        "bet": 20.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -20.0
+      },
+      {
+        "timestamp": 1784495076,
+        "id": "76084",
+        "game": "dice",
+        "bet": 10.0,
+        "result": "win",
+        "winnings": 19.2,
+        "profit": 9.2
+      },
+      {
+        "timestamp": 1784495174,
+        "id": "74727",
+        "game": "darts",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784495203,
+        "id": "03723",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784495209,
+        "id": "09030",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784495220,
+        "id": "20692",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784495225,
+        "id": "25173",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784495228,
+        "id": "28901",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784495232,
+        "id": "32125",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784495235,
+        "id": "35488",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784495238,
+        "id": "38564",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784495241,
+        "id": "41682",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784495244,
+        "id": "44689",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784495247,
+        "id": "47673",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784495250,
+        "id": "50605",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784495384,
+        "id": "84378",
+        "game": "cashout",
+        "bet": 156.21,
+        "result": "cashout",
+        "winnings": 135.38,
+        "profit": -156.21
+      },
+      {
+        "timestamp": 1784495539,
+        "id": "39333",
+        "game": "sixseven",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784495543,
+        "id": "43754",
+        "game": "sixseven",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784495547,
+        "id": "47613",
+        "game": "sixseven",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784495551,
+        "id": "51079",
+        "game": "sixseven",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784495554,
+        "id": "54199",
+        "game": "sixseven",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784495557,
+        "id": "57208",
+        "game": "sixseven",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784495560,
+        "id": "60233",
+        "game": "sixseven",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784495563,
+        "id": "63450",
+        "game": "sixseven",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784497839,
+        "id": "39884",
+        "game": "dice",
+        "bet": 298.27,
+        "result": "win",
+        "winnings": 572.68,
+        "profit": 274.40999999999997
+      },
+      {
+        "timestamp": 1784501793,
+        "id": "93374",
+        "game": "dice",
+        "bet": 20.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -20.0
+      },
+      {
+        "timestamp": 1784503503,
+        "id": "03385",
+        "game": "dice",
+        "bet": 40.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -40.0
+      },
+      {
+        "timestamp": 1784503521,
+        "id": "21374",
+        "game": "limbo",
+        "bet": 1.1,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.1
+      },
+      {
+        "timestamp": 1784503556,
+        "id": "56445",
+        "game": "dice",
+        "bet": 20.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -20.0
+      },
+      {
+        "timestamp": 1784503592,
+        "id": "92021",
+        "game": "predict",
+        "bet": 544.58,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -544.58
+      }
+    ],
+    "7921582588": [
+      {
+        "timestamp": 1784303852,
+        "id": "52100",
+        "game": "blackjack",
+        "bet": 2.02,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -2.02
+      },
+      {
+        "timestamp": 1784304637,
+        "id": "37243",
+        "game": "blackjack",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784304951,
+        "id": "51492",
+        "game": "blackjack",
+        "bet": 8.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -8.0
+      },
+      {
+        "timestamp": 1784305293,
+        "id": "93032",
+        "game": "blackjack",
+        "bet": 20.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -20.0
+      },
+      {
+        "timestamp": 1784310248,
+        "id": "48013",
+        "game": "roulette",
+        "bet": 7.0,
+        "result": "win",
+        "winnings": 14.0,
+        "profit": 7.0
+      },
+      {
+        "timestamp": 1784310262,
+        "id": "62038",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784310279,
+        "id": "79923",
+        "game": "roulette",
+        "bet": 4.0,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -4.0
+      }
+    ],
+    "8258313408": [
+      {
+        "timestamp": 1784305515,
+        "id": "15832",
+        "game": "dice",
+        "bet": 7.0,
+        "result": "win",
+        "winnings": 13.44,
+        "profit": 6.4399999999999995
+      },
+      {
+        "timestamp": 1784305532,
+        "id": "32544",
+        "game": "dice",
+        "bet": 7.0,
+        "result": "win",
+        "winnings": 13.44,
+        "profit": 6.4399999999999995
+      },
+      {
+        "timestamp": 1784305549,
+        "id": "49567",
+        "game": "blackjack",
+        "bet": 19.88,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -19.88
+      }
+    ],
+    "6480187723": [
+      {
+        "timestamp": 1784308067,
+        "id": "67657",
+        "game": "dice",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 1.92,
+        "profit": 0.9199999999999999
+      },
+      {
+        "timestamp": 1784308206,
+        "id": "06312",
+        "game": "coinflip",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784308222,
+        "id": "22787",
+        "game": "coinflip",
+        "bet": 2.0,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -2.0
+      },
+      {
+        "timestamp": 1784308238,
+        "id": "38160",
+        "game": "coinflip",
+        "bet": 1.92,
+        "result": "win",
+        "winnings": 3.61,
+        "profit": 1.69
+      },
+      {
+        "timestamp": 1784308258,
+        "id": "58337",
+        "game": "coinflip",
+        "bet": 1.61,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -1.61
+      },
+      {
+        "timestamp": 1784308271,
+        "id": "71207",
+        "game": "coinflip",
+        "bet": 2.0,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -2.0
+      }
+    ],
+    "8280138098": [
+      {
+        "timestamp": 1784308620,
+        "id": "20254",
+        "game": "dice",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 1.92,
+        "profit": 0.9199999999999999
+      },
+      {
+        "timestamp": 1784308786,
+        "id": "86509",
+        "game": "darts",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784308890,
+        "id": "90017",
+        "game": "dice",
+        "bet": 3.92,
+        "result": "win",
+        "winnings": 7.53,
+        "profit": 3.6100000000000003
+      },
+      {
+        "timestamp": 1784309148,
+        "id": "48368",
+        "game": "sixseven",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1784309234,
+        "id": "34442",
+        "game": "sixseven",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784309243,
+        "id": "43491",
+        "game": "sixseven",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      }
+    ],
+    "7413708155": [
+      {
+        "timestamp": 1784309179,
+        "id": "79584",
+        "game": "darts",
+        "bet": 3.0,
+        "result": "win",
+        "winnings": 5.76,
+        "profit": 2.76
+      },
+      {
+        "timestamp": 1784309813,
+        "id": "13315",
+        "game": "blackjack",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 2.0,
+        "profit": 1.0
+      },
+      {
+        "timestamp": 1784310080,
+        "id": "80352",
+        "game": "dice",
+        "bet": 6.76,
+        "result": "win",
+        "winnings": 12.98,
+        "profit": 6.220000000000001
+      },
+      {
+        "timestamp": 1784310537,
+        "id": "37524",
+        "game": "blackjack",
+        "bet": 10.0,
+        "result": "win",
+        "winnings": 20.0,
+        "profit": 10.0
+      },
+      {
+        "timestamp": 1784310598,
+        "id": "98588",
+        "game": "darts",
+        "bet": 22.98,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -22.98
+      }
+    ],
+    "8506761820": [
+      {
+        "timestamp": 1784468429,
+        "id": "29129",
+        "game": "dice",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 1.92,
+        "profit": 0.9199999999999999
+      },
+      {
+        "timestamp": 1784468447,
+        "id": "47809",
+        "game": "dice",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784468471,
+        "id": "71679",
+        "game": "dice",
+        "bet": 2.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -2.0
+      },
+      {
+        "timestamp": 1784468504,
+        "id": "04004",
+        "game": "dice",
+        "bet": 2.0,
+        "result": "win",
+        "winnings": 3.84,
+        "profit": 1.8399999999999999
+      },
+      {
+        "timestamp": 1784468528,
+        "id": "28832",
+        "game": "dice",
+        "bet": 4.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -4.0
+      },
+      {
+        "timestamp": 1784468627,
+        "id": "27919",
+        "game": "blackjack",
+        "bet": 1.0,
+        "result": "push",
+        "winnings": 1.0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784468644,
+        "id": "44514",
+        "game": "blackjack",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784468800,
+        "id": "00146",
+        "game": "darts",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 1.92,
+        "profit": 0.9199999999999999
+      },
+      {
+        "timestamp": 1784468825,
+        "id": "25600",
+        "game": "darts",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 1.92,
+        "profit": 0.9199999999999999
+      },
+      {
+        "timestamp": 1784468860,
+        "id": "60245",
+        "game": "darts",
+        "bet": 2.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -2.0
+      },
+      {
+        "timestamp": 1784469235,
+        "id": "35055",
+        "game": "dice",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 1.92,
+        "profit": 0.9199999999999999
+      },
+      {
+        "timestamp": 1784469282,
+        "id": "82939",
+        "game": "dice",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 1.92,
+        "profit": 0.9199999999999999
+      },
+      {
+        "timestamp": 1784469324,
+        "id": "24069",
+        "game": "roulette",
+        "bet": 2.84,
+        "result": "loss",
+        "winnings": 0.0,
+        "profit": -2.84
+      }
+    ],
+    "8749482236": [
+      {
+        "timestamp": 1784469072,
+        "id": "72064",
+        "game": "cashout",
+        "bet": 2.0,
+        "result": "cashout",
+        "winnings": 0.8,
+        "profit": -2.0
+      },
+      {
+        "timestamp": 1784469410,
+        "id": "10176",
+        "game": "darts",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 1.92,
+        "profit": 0.9199999999999999
+      },
+      {
+        "timestamp": 1784469449,
+        "id": "49750",
+        "game": "darts",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 1.92,
+        "profit": 0.9199999999999999
+      },
+      {
+        "timestamp": 1784535216,
+        "id": "16563",
+        "game": "dice",
+        "bet": 2.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -2.0
+      }
+    ],
+    "8620081053": [
+      {
+        "timestamp": 1784490456,
+        "id": "56660",
+        "game": "dice",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784490476,
+        "id": "76864",
+        "game": "dice",
+        "bet": 2.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -2.0
+      },
+      {
+        "timestamp": 1784490863,
+        "id": "63923",
+        "game": "darts",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784492298,
+        "id": "98968",
+        "game": "sixseven",
+        "bet": 2.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -2.0
+      },
+      {
+        "timestamp": 1784492609,
+        "id": "09247",
+        "game": "blackjack",
+        "bet": 2.0,
+        "result": "win",
+        "winnings": 4.0,
+        "profit": 2.0
+      },
+      {
+        "timestamp": 1784492631,
+        "id": "31070",
+        "game": "blackjack",
+        "bet": 2.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -2.0
+      },
+      {
+        "timestamp": 1784492644,
+        "id": "44936",
+        "game": "blackjack",
+        "bet": 2.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -2.0
+      }
+    ],
+    "8904512013": [
+      {
+        "timestamp": 1784491122,
+        "id": "22947",
+        "game": "sixseven",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784496097,
+        "id": "97454",
+        "game": "sixseven",
+        "bet": 1.25,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.25
+      },
+      {
+        "timestamp": 1784501312,
+        "id": "12665",
+        "game": "bowling",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1784588152,
+        "id": "52071",
+        "game": "soccer",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784588178,
+        "id": "78330",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784588195,
+        "id": "95745",
+        "game": "sixseven",
+        "bet": 10.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -10.0
+      },
+      {
+        "timestamp": 1784588229,
+        "id": "29161",
+        "game": "sixseven",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -5.0
+      }
+    ],
+    "8952215621": [
+      {
+        "timestamp": 1784494826,
+        "id": "26630",
+        "game": "dice",
+        "bet": 1.0,
+        "result": "win",
+        "winnings": 1.92,
+        "profit": 0.9199999999999999
+      },
+      {
+        "timestamp": 1784495417,
+        "id": "17739",
+        "game": "dice",
+        "bet": 1.92,
+        "result": "win",
+        "winnings": 3.69,
+        "profit": 1.77
+      },
+      {
+        "timestamp": 1784495657,
+        "id": "57972",
+        "game": "dice",
+        "bet": 3.69,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -3.69
+      },
+      {
+        "timestamp": 1784563003,
+        "id": "03666",
+        "game": "dice",
+        "bet": 1.25,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.25
+      },
+      {
+        "timestamp": 1784754545,
+        "id": "45022",
+        "game": "dice",
+        "bet": 2.0,
+        "result": "win",
+        "winnings": 3.84,
+        "profit": 1.8399999999999999
+      },
+      {
+        "timestamp": 1784754791,
+        "id": "91562",
+        "game": "dice",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784754861,
+        "id": "61084",
+        "game": "cashout",
+        "bet": 2.84,
+        "result": "cashout",
+        "winnings": 1.28,
+        "profit": -2.84
+      },
+      {
+        "timestamp": 1784754909,
+        "id": "09898",
+        "game": "dice",
+        "bet": 1.28,
+        "result": "win",
+        "winnings": 2.46,
+        "profit": 1.18
+      },
+      {
+        "timestamp": 1784755024,
+        "id": "24210",
+        "game": "dice",
+        "bet": 2.46,
+        "result": "win",
+        "winnings": 4.72,
+        "profit": 2.26
+      },
+      {
+        "timestamp": 1784755134,
+        "id": "34042",
+        "game": "dice",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      },
+      {
+        "timestamp": 1784755199,
+        "id": "99545",
+        "game": "dice",
+        "bet": 2.0,
+        "result": "win",
+        "winnings": 3.84,
+        "profit": 1.8399999999999999
+      }
+    ],
+    "6711038704": [
+      {
+        "timestamp": 1784587570,
+        "id": "70113",
+        "game": "bowling",
+        "bet": 5.0,
+        "result": "win",
+        "winnings": 9.6,
+        "profit": 4.6
+      },
+      {
+        "timestamp": 1784587584,
+        "id": "84732",
+        "game": "bowling",
+        "bet": 5.0,
+        "result": "win",
+        "winnings": 9.6,
+        "profit": 4.6
+      }
+    ],
+    "7406836048": [
+      {
+        "timestamp": 1784653544,
+        "id": "44884",
+        "game": "dice",
+        "bet": 1.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -1.0
+      }
+    ],
+    "6158372230": [
+      {
+        "timestamp": 1784724552,
+        "id": "52203",
+        "game": "dice",
+        "bet": 2.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -2.0
+      }
+    ],
+    "7957326461": [
+      {
+        "timestamp": 1785520687,
+        "id": "87074",
+        "game": "blackjack",
+        "bet": 5.0,
+        "result": "win",
+        "winnings": 10.0,
+        "profit": 5.0
+      },
+      {
+        "timestamp": 1785520696,
+        "id": "96970",
+        "game": "blackjack",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1785520711,
+        "id": "11713",
+        "game": "blackjack",
+        "bet": 5.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -5.0
+      },
+      {
+        "timestamp": 1785521304,
+        "id": "04351",
+        "game": "blackjack",
+        "bet": 10.0,
+        "result": "win",
+        "winnings": 20.0,
+        "profit": 10.0
+      },
+      {
+        "timestamp": 1785521421,
+        "id": "21802",
+        "game": "dice",
+        "bet": 26.5,
+        "result": "win",
+        "winnings": 50.88,
+        "profit": 24.380000000000003
+      },
+      {
+        "timestamp": 1785521533,
+        "id": "33035",
+        "game": "blackjack",
+        "bet": 10.0,
+        "result": "win",
+        "winnings": 20.0,
+        "profit": 10.0
+      },
+      {
+        "timestamp": 1785521542,
+        "id": "42745",
+        "game": "blackjack",
+        "bet": 20.0,
+        "result": "win",
+        "winnings": 40.0,
+        "profit": 20.0
+      },
+      {
+        "timestamp": 1785521708,
+        "id": "08827",
+        "game": "dice",
+        "bet": 53.69,
+        "result": "win",
+        "winnings": 103.08,
+        "profit": 49.39
+      },
+      {
+        "timestamp": 1785522908,
+        "id": "08157",
+        "game": "blackjack",
+        "bet": 19.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -19.0
+      },
+      {
+        "timestamp": 1785522953,
+        "id": "53974",
+        "game": "blackjack",
+        "bet": 19.0,
+        "result": "win",
+        "winnings": 38.0,
+        "profit": 19.0
+      },
+      {
+        "timestamp": 1785522972,
+        "id": "72772",
+        "game": "blackjack",
+        "bet": 19.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -19.0
+      },
+      {
+        "timestamp": 1785522984,
+        "id": "84159",
+        "game": "blackjack",
+        "bet": 19.0,
+        "result": "win",
+        "winnings": 38.0,
+        "profit": 19.0
+      },
+      {
+        "timestamp": 1785523003,
+        "id": "03729",
+        "game": "blackjack",
+        "bet": 112.0,
+        "result": "win",
+        "winnings": 224.0,
+        "profit": 112.0
+      },
+      {
+        "timestamp": 1785525564,
+        "id": "64708",
+        "game": "dice",
+        "bet": 268.77,
+        "result": "win",
+        "winnings": 516.04,
+        "profit": 247.26999999999998
+      },
+      {
+        "timestamp": 1785526000,
+        "id": "00088",
+        "game": "dice_pvp",
+        "bet": 80.0,
+        "result": "win",
+        "winnings": 153.6,
+        "profit": 73.6
+      },
+      {
+        "timestamp": 1785526096,
+        "id": "96437",
+        "game": "dice_pvp",
+        "bet": 149.9,
+        "result": "win",
+        "winnings": 287.81,
+        "profit": 137.91
+      },
+      {
+        "timestamp": 1785526263,
+        "id": "63527",
+        "game": "dice_pvp",
+        "bet": 100.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -100.0
+      },
+      {
+        "timestamp": 1785526365,
+        "id": "65027",
+        "game": "dice",
+        "bet": 300.0,
+        "result": "win",
+        "winnings": 576.0,
+        "profit": 276.0
+      },
+      {
+        "timestamp": 1785526501,
+        "id": "01545",
+        "game": "dice_pvp",
+        "bet": 200.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -200.0
+      },
+      {
+        "timestamp": 1785526609,
+        "id": "09171",
+        "game": "dice",
+        "bet": 300.0,
+        "result": "win",
+        "winnings": 576.0,
+        "profit": 276.0
+      },
+      {
+        "timestamp": 1785527180,
+        "id": "80152",
+        "game": "dice",
+        "bet": 300.0,
+        "result": "win",
+        "winnings": 576.0,
+        "profit": 276.0
+      },
+      {
+        "timestamp": 1785527279,
+        "id": "79520",
+        "game": "dice",
+        "bet": 300.0,
+        "result": "win",
+        "winnings": 576.0,
+        "profit": 276.0
+      },
+      {
+        "timestamp": 1785527338,
+        "id": "38957",
+        "game": "dice",
+        "bet": 300.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -300.0
+      },
+      {
+        "timestamp": 1785527880,
+        "id": "80787",
+        "game": "dice",
+        "bet": 50.0,
+        "result": "win",
+        "winnings": 96.0,
+        "profit": 46.0
+      },
+      {
+        "timestamp": 1785527991,
+        "id": "91821",
+        "game": "dice",
+        "bet": 300.0,
+        "result": "win",
+        "winnings": 576.0,
+        "profit": 276.0
+      },
+      {
+        "timestamp": 1785528154,
+        "id": "54965",
+        "game": "dice",
+        "bet": 300.0,
+        "result": "win",
+        "winnings": 576.0,
+        "profit": 276.0
+      },
+      {
+        "timestamp": 1785528256,
+        "id": "56238",
+        "game": "dice",
+        "bet": 300.0,
+        "result": "win",
+        "winnings": 576.0,
+        "profit": 276.0
+      }
+    ],
+    "8451331125": [
+      {
+        "timestamp": 1785552296,
+        "id": "96981",
+        "game": "dice",
+        "bet": 15.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -15.0
+      },
+      {
+        "timestamp": 1785552309,
+        "id": "09995",
+        "game": "dice",
+        "bet": 15.0,
+        "result": "win",
+        "winnings": 28.8,
+        "profit": 13.8
+      },
+      {
+        "timestamp": 1785552360,
+        "id": "60238",
+        "game": "bowling",
+        "bet": 15.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -15.0
+      }
+    ]
+  },
+  "referral_data": {
+    "6507885059": "7113807703",
+    "8079647641": "8295319474",
+    "8937539667": "8295319474",
+    "7756061444": "8295319474",
+    "8205342562": "7921582588",
+    "8266307749": "7921582588",
+    "8229783512": "7921582588",
+    "8506761820": "7921582588",
+    "8258313408": "7921582588",
+    "8598790977": "7921582588",
+    "8717633369": "7921582588",
+    "8461511785": "7921582588",
+    "5050725779": "7921582588",
+    "932498457": "7921582588",
+    "6895266893": "7921582588",
+    "971756831": "7921582588",
+    "5770536017": "7921582588",
+    "7413708155": "8598790977",
+    "8865598818": "6158372230",
+    "8753164790": "6158372230",
+    "8015937977": "6158372230",
+    "6367783103": "6158372230",
+    "8570392376": "6158372230",
+    "8076103125": "6158372230",
+    "8168761718": "6158372230",
+    "8720350091": "8952215621",
+    "6325809246": "8952215621",
+    "8125273430": "8952215621",
+    "5555850903": "8952215621",
+    "1321462855": "8952215621",
+    "7168902486": "8952215621",
+    "7145628016": "8952215621",
+    "8393155020": "8952215621",
+    "8273511817": "8952215621",
+    "8239365440": "8952215621",
+    "7608337419": "8952215621",
+    "8215990557": "8952215621",
+    "8263690986": "8952215621",
+    "8177056357": "8952215621",
+    "8471618852": "8952215621",
+    "8214163704": "8952215621",
+    "7774222797": "8952215621",
+    "8181011479": "8952215621",
+    "8904512013": "8952215621"
+  },
+  "referral_earnings": {},
+  "user_raffle_tickets": {},
+  "pending_deposits": {},
+  "pending_withdrawals": {
+    "npw_8079647641_1784254078": {
+      "user_id": "8079647641",
+      "username": "Akki",
+      "telegram_username": "akki_286",
+      "amount_usd": 11.5,
+      "crypto": "usdterc20",
+      "display_name": "USDT (ERC20)",
+      "wallet_address": "0x2446CE6c4933d899573c6dC9f51139B9114381B2",
+      "status": "pending",
+      "created_at": 1784254078.834861
+    },
+    "npw_8952215621_1784751178": {
+      "user_id": "8952215621",
+      "username": "\u2014\u035e\u035f\u035e\u035f \ud835\udc00\ud835\udc15\ud835\udc08\ud835\udc0d\ud835\udc00\ud835\udc12\ud835\udc07 \ud83c\udf09",
+      "telegram_username": "Avinash7789",
+      "amount_usd": 2.0,
+      "crypto": "ltc",
+      "display_name": "Litecoin (LTC)",
+      "wallet_address": "ltc1ql70l4m4449kk37ue55pv3wcmjl4wyx6lqzseay",
+      "status": "pending",
+      "created_at": 1784751178.270011
+    },
+    "npw_8451331125_1785552258": {
+      "user_id": "8451331125",
+      "username": "SMOKER @raika",
+      "telegram_username": "SMOKER09",
+      "amount_usd": 50.0,
+      "crypto": "ltc",
+      "display_name": "Litecoin (LTC)",
+      "wallet_address": "ltc1qmgktdemlpu9r99uvwqrjszmj5ptgk2nv4nym2p",
+      "status": "pending",
+      "created_at": 1785552258.1732938
+    },
+    "npw_8451331125_1785552567": {
+      "user_id": "8451331125",
+      "username": "SMOKER @raika",
+      "telegram_username": "SMOKER09",
+      "amount_usd": 2.0,
+      "crypto": "ltc",
+      "display_name": "Litecoin (LTC)",
+      "wallet_address": "ltc1qmgktdemlpu9r99uvwqrjszmj5ptgk2nv4nym2p",
+      "status": "pending",
+      "created_at": 1785552567.4388254
+    },
+    "npw_8451331125_1785552608": {
+      "user_id": "8451331125",
+      "username": "SMOKER @raika",
+      "telegram_username": "SMOKER09",
+      "amount_usd": 231.8,
+      "crypto": "ltc",
+      "display_name": "Litecoin (LTC)",
+      "wallet_address": "ltc1qmgktdemlpu9r99uvwqrjszmj5ptgk2nv4nym2p",
+      "status": "pending",
+      "created_at": 1785552608.6056552
+    }
+  },
+  "active_games": {},
+  "hilo_games": {},
+  "crypto_house_balances": {
+    "USDT": 1926.8566
+  }
+}

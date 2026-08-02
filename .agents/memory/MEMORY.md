@@ -1,0 +1,1 @@
+- [Casino language preference](casino-language-preference.md) — language is stored independently from currency and must be rehydrated into the translator after every restart.

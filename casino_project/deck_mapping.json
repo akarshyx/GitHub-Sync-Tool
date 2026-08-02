@@ -1,0 +1,314 @@
+{
+  "A_spades": {
+    "name": "A\u2660",
+    "value": 1,
+    "suit": "spades",
+    "symbol": "\u2660"
+  },
+  "2_spades": {
+    "name": "2\u2660",
+    "value": 2,
+    "suit": "spades",
+    "symbol": "\u2660"
+  },
+  "3_spades": {
+    "name": "3\u2660",
+    "value": 3,
+    "suit": "spades",
+    "symbol": "\u2660"
+  },
+  "4_spades": {
+    "name": "4\u2660",
+    "value": 4,
+    "suit": "spades",
+    "symbol": "\u2660"
+  },
+  "5_spades": {
+    "name": "5\u2660",
+    "value": 5,
+    "suit": "spades",
+    "symbol": "\u2660"
+  },
+  "6_spades": {
+    "name": "6\u2660",
+    "value": 6,
+    "suit": "spades",
+    "symbol": "\u2660"
+  },
+  "7_spades": {
+    "name": "7\u2660",
+    "value": 7,
+    "suit": "spades",
+    "symbol": "\u2660"
+  },
+  "8_spades": {
+    "name": "8\u2660",
+    "value": 8,
+    "suit": "spades",
+    "symbol": "\u2660"
+  },
+  "9_spades": {
+    "name": "9\u2660",
+    "value": 9,
+    "suit": "spades",
+    "symbol": "\u2660"
+  },
+  "10_spades": {
+    "name": "10\u2660",
+    "value": 10,
+    "suit": "spades",
+    "symbol": "\u2660"
+  },
+  "J_spades": {
+    "name": "J\u2660",
+    "value": 11,
+    "suit": "spades",
+    "symbol": "\u2660"
+  },
+  "Q_spades": {
+    "name": "Q\u2660",
+    "value": 12,
+    "suit": "spades",
+    "symbol": "\u2660"
+  },
+  "K_spades": {
+    "name": "K\u2660",
+    "value": 13,
+    "suit": "spades",
+    "symbol": "\u2660"
+  },
+  "A_hearts": {
+    "name": "A\u2665",
+    "value": 1,
+    "suit": "hearts",
+    "symbol": "\u2665"
+  },
+  "2_hearts": {
+    "name": "2\u2665",
+    "value": 2,
+    "suit": "hearts",
+    "symbol": "\u2665"
+  },
+  "3_hearts": {
+    "name": "3\u2665",
+    "value": 3,
+    "suit": "hearts",
+    "symbol": "\u2665"
+  },
+  "4_hearts": {
+    "name": "4\u2665",
+    "value": 4,
+    "suit": "hearts",
+    "symbol": "\u2665"
+  },
+  "5_hearts": {
+    "name": "5\u2665",
+    "value": 5,
+    "suit": "hearts",
+    "symbol": "\u2665"
+  },
+  "6_hearts": {
+    "name": "6\u2665",
+    "value": 6,
+    "suit": "hearts",
+    "symbol": "\u2665"
+  },
+  "7_hearts": {
+    "name": "7\u2665",
+    "value": 7,
+    "suit": "hearts",
+    "symbol": "\u2665"
+  },
+  "8_hearts": {
+    "name": "8\u2665",
+    "value": 8,
+    "suit": "hearts",
+    "symbol": "\u2665"
+  },
+  "9_hearts": {
+    "name": "9\u2665",
+    "value": 9,
+    "suit": "hearts",
+    "symbol": "\u2665"
+  },
+  "10_hearts": {
+    "name": "10\u2665",
+    "value": 10,
+    "suit": "hearts",
+    "symbol": "\u2665"
+  },
+  "J_hearts": {
+    "name": "J\u2665",
+    "value": 11,
+    "suit": "hearts",
+    "symbol": "\u2665"
+  },
+  "Q_hearts": {
+    "name": "Q\u2665",
+    "value": 12,
+    "suit": "hearts",
+    "symbol": "\u2665"
+  },
+  "K_hearts": {
+    "name": "K\u2665",
+    "value": 13,
+    "suit": "hearts",
+    "symbol": "\u2665"
+  },
+  "A_diamonds": {
+    "name": "A\u2666",
+    "value": 1,
+    "suit": "diamonds",
+    "symbol": "\u2666"
+  },
+  "2_diamonds": {
+    "name": "2\u2666",
+    "value": 2,
+    "suit": "diamonds",
+    "symbol": "\u2666"
+  },
+  "3_diamonds": {
+    "name": "3\u2666",
+    "value": 3,
+    "suit": "diamonds",
+    "symbol": "\u2666"
+  },
+  "4_diamonds": {
+    "name": "4\u2666",
+    "value": 4,
+    "suit": "diamonds",
+    "symbol": "\u2666"
+  },
+  "5_diamonds": {
+    "name": "5\u2666",
+    "value": 5,
+    "suit": "diamonds",
+    "symbol": "\u2666"
+  },
+  "6_diamonds": {
+    "name": "6\u2666",
+    "value": 6,
+    "suit": "diamonds",
+    "symbol": "\u2666"
+  },
+  "7_diamonds": {
+    "name": "7\u2666",
+    "value": 7,
+    "suit": "diamonds",
+    "symbol": "\u2666"
+  },
+  "8_diamonds": {
+    "name": "8\u2666",
+    "value": 8,
+    "suit": "diamonds",
+    "symbol": "\u2666"
+  },
+  "9_diamonds": {
+    "name": "9\u2666",
+    "value": 9,
+    "suit": "diamonds",
+    "symbol": "\u2666"
+  },
+  "10_diamonds": {
+    "name": "10\u2666",
+    "value": 10,
+    "suit": "diamonds",
+    "symbol": "\u2666"
+  },
+  "J_diamonds": {
+    "name": "J\u2666",
+    "value": 11,
+    "suit": "diamonds",
+    "symbol": "\u2666"
+  },
+  "Q_diamonds": {
+    "name": "Q\u2666",
+    "value": 12,
+    "suit": "diamonds",
+    "symbol": "\u2666"
+  },
+  "K_diamonds": {
+    "name": "K\u2666",
+    "value": 13,
+    "suit": "diamonds",
+    "symbol": "\u2666"
+  },
+  "A_clubs": {
+    "name": "A\u2663",
+    "value": 1,
+    "suit": "clubs",
+    "symbol": "\u2663"
+  },
+  "2_clubs": {
+    "name": "2\u2663",
+    "value": 2,
+    "suit": "clubs",
+    "symbol": "\u2663"
+  },
+  "3_clubs": {
+    "name": "3\u2663",
+    "value": 3,
+    "suit": "clubs",
+    "symbol": "\u2663"
+  },
+  "4_clubs": {
+    "name": "4\u2663",
+    "value": 4,
+    "suit": "clubs",
+    "symbol": "\u2663"
+  },
+  "5_clubs": {
+    "name": "5\u2663",
+    "value": 5,
+    "suit": "clubs",
+    "symbol": "\u2663"
+  },
+  "6_clubs": {
+    "name": "6\u2663",
+    "value": 6,
+    "suit": "clubs",
+    "symbol": "\u2663"
+  },
+  "7_clubs": {
+    "name": "7\u2663",
+    "value": 7,
+    "suit": "clubs",
+    "symbol": "\u2663"
+  },
+  "8_clubs": {
+    "name": "8\u2663",
+    "value": 8,
+    "suit": "clubs",
+    "symbol": "\u2663"
+  },
+  "9_clubs": {
+    "name": "9\u2663",
+    "value": 9,
+    "suit": "clubs",
+    "symbol": "\u2663"
+  },
+  "10_clubs": {
+    "name": "10\u2663",
+    "value": 10,
+    "suit": "clubs",
+    "symbol": "\u2663"
+  },
+  "J_clubs": {
+    "name": "J\u2663",
+    "value": 11,
+    "suit": "clubs",
+    "symbol": "\u2663"
+  },
+  "Q_clubs": {
+    "name": "Q\u2663",
+    "value": 12,
+    "suit": "clubs",
+    "symbol": "\u2663"
+  },
+  "K_clubs": {
+    "name": "K\u2663",
+    "value": 13,
+    "suit": "clubs",
+    "symbol": "\u2663"
+  }
+}

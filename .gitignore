@@ -47,3 +47,7 @@ Thumbs.db
 # Replit
 .cache/
 .local/
+
+# Local credentials and environment files
+bot.env
+casino_project/bot.env

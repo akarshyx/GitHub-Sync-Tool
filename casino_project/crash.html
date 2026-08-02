@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Rollers — Crash</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+  html,body{
+    height:100%;
+    background:#0d1117;
+    color:#fff;
+    font-family:'Inter',sans-serif;
+    -webkit-font-smoothing:antialiased;
+    overscroll-behavior:none;
+  }
+
+  .app{
+    max-width:480px;
+    margin:0 auto;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    padding:12px 14px 90px;
+  }
+
+  /* ── top bar ── */
+  .topbar{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:4px 0 16px;
+  }
+  .back{
+    display:flex;align-items:center;gap:4px;
+    color:#8b949e;font-size:15px;font-weight:500;
+    border:none;background:none;cursor:pointer;
+    padding:6px 4px;
+  }
+  .back svg{width:8px;height:14px;stroke:#8b949e;stroke-width:2.5;fill:none;}
+  .titleblock{text-align:center;}
+  .titleblock h1{font-size:17px;font-weight:700;color:#fff;letter-spacing:.2px;}
+  .more{
+    width:34px;height:34px;border-radius:50%;
+    border:1px solid #21262d;
+    display:flex;align-items:center;justify-content:center;
+    color:#8b949e;font-size:20px;font-weight:700;letter-spacing:1px;
+    cursor:pointer;
+  }
+
+  /* ── identity row ── */
+  .idrow{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;}
+  .brand{font-size:22px;font-weight:800;color:#fff;letter-spacing:.5px;}
+  .wallet{display:flex;align-items:center;gap:10px;}
+  .balance-pill{
+    display:flex;align-items:center;gap:6px;
+    background:#161b22;border:1px solid #21262d;
+    padding:7px 12px 7px 8px;border-radius:999px;
+    font-family:'JetBrains Mono',monospace;font-weight:700;font-size:14px;color:#fff;
+  }
+  .bal-icon{
+    width:22px;height:22px;border-radius:50%;
+    background:linear-gradient(135deg,#3b82f6,#1d4ed8);
+    display:flex;align-items:center;justify-content:center;
+    font-size:12px;font-weight:800;color:#fff;flex:none;
+  }
+  .avatar{
+    width:38px;height:38px;border-radius:50%;
+    background:linear-gradient(135deg,#3b82f6,#7c3aed);
+    border:2px solid #3b82f6;
+    display:flex;align-items:center;justify-content:center;
+    font-size:15px;font-weight:700;color:#fff;
+    overflow:hidden;flex:none;
+  }
+  .avatar img{width:100%;height:100%;object-fit:cover;}
+
+  /* ── history chips ── */
+  .history{
+    display:flex;gap:6px;overflow-x:auto;
+    padding:2px 0 12px;scrollbar-width:none;
+  }
+  .history::-webkit-scrollbar{display:none;}
+  .chip{
+    flex:none;
+    padding:5px 12px;
+    border-radius:999px;
+    font-family:'JetBrains Mono',monospace;
+    font-weight:700;font-size:12px;white-space:nowrap;
+  }
+  /* crashed (≤2x) — dark muted */
+  .chip.bust{background:#1c2128;color:#8b949e;border:1px solid #30363d;}
+  /* win — bright green filled */
+  .chip.win{background:#1a4731;color:#4ade80;border:1px solid #166534;}
+
+  /* ── graph panel ── */
+  .panel{
+    background:#161b22;
+    border:1px solid #21262d;
+    border-radius:16px;
+    overflow:hidden;
+    margin-bottom:14px;
+    position:relative;
+  }
+  .graph-wrap{position:relative;height:230px;}
+  canvas{display:block;width:100%;height:100%;}
+
+  .multi-readout{
+    position:absolute;
+    top:46%;left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;pointer-events:none;
+  }
+  .multi-readout .x{
+    font-family:'JetBrains Mono',monospace;
+    font-weight:700;font-size:44px;
+    color:#4ade80;
+    text-shadow:0 0 30px rgba(74,222,128,.4);
+    line-height:1;
+    transition:color .15s;
+  }
+  .multi-readout .x.crashed{
+    color:#f87171;
+    text-shadow:0 0 30px rgba(248,113,113,.4);
+  }
+  .multi-readout .status{
+    font-size:11px;letter-spacing:2px;text-transform:uppercase;
+    color:#8b949e;margin-top:6px;
+  }
+
+  /* countdown badge */
+  .countdown-ring{
+    position:absolute;top:10px;right:12px;
+    display:flex;align-items:center;gap:5px;
+    background:rgba(13,17,23,.8);backdrop-filter:blur(8px);
+    border:1px solid #30363d;
+    padding:4px 10px;border-radius:999px;
+    font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;
+    color:#4ade80;
+  }
+
+  /* result flash overlay */
+  .result-flash{
+    position:absolute;inset:0;z-index:5;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    background:rgba(0,0,0,.6);
+    opacity:0;pointer-events:none;transition:opacity .2s;
+  }
+  .result-flash.show{opacity:1;}
+  .rf-amount{
+    font-family:'JetBrains Mono',monospace;font-weight:800;font-size:42px;
+    transform:scale(.85);transition:transform .25s cubic-bezier(.34,1.56,.64,1);
+  }
+  .result-flash.show .rf-amount{transform:scale(1);}
+  .rf-amount.win{color:#4ade80;text-shadow:0 0 30px rgba(74,222,128,.5);}
+  .rf-amount.loss{color:#f87171;text-shadow:0 0 30px rgba(248,113,113,.5);}
+  .rf-sub{font-size:13px;color:#8b949e;margin-top:8px;font-family:'JetBrains Mono',monospace;}
+
+  /* ── bet panel ── */
+  .betpanel{
+    background:#161b22;border:1px solid #21262d;border-radius:16px;
+    padding:14px;display:flex;flex-direction:column;gap:10px;
+  }
+
+  /* input row */
+  .field{
+    display:flex;align-items:center;
+    background:#0d1117;border:1px solid #30363d;border-radius:12px;
+    padding:11px 12px;gap:8px;
+  }
+  .field input{
+    background:none;border:none;outline:none;
+    color:#fff;font-family:'JetBrains Mono',monospace;
+    font-size:15px;font-weight:600;width:100%;min-width:0;
+  }
+  .field input::placeholder{color:#4b5563;font-weight:500;}
+  .field-actions{display:flex;gap:6px;flex:none;}
+
+  /* green $ coin button */
+  .coin-btn{
+    width:30px;height:30px;border-radius:50%;
+    background:linear-gradient(135deg,#22c55e,#16a34a);
+    display:flex;align-items:center;justify-content:center;
+    font-size:13px;font-weight:800;color:#fff;flex:none;
+    border:none;cursor:default;
+  }
+
+  /* 1/2  x2 buttons */
+  .pill-btn{
+    background:#21262d;border:1px solid #30363d;color:#c9d1d9;
+    font-size:12px;font-weight:600;padding:6px 10px;
+    border-radius:8px;cursor:pointer;flex:none;
+    transition:background .12s;
+  }
+  .pill-btn:active{background:#30363d;}
+
+  /* ▼ ▲ stepper */
+  .stepper{display:flex;gap:6px;flex:none;}
+  .stepper button{
+    width:30px;height:30px;border-radius:8px;
+    border:1px solid #30363d;background:#21262d;
+    color:#8b949e;font-size:13px;cursor:pointer;
+    display:flex;align-items:center;justify-content:center;
+    transition:background .12s;
+  }
+  .stepper button:active{background:#30363d;}
+
+  /* main CTA — blue bet button */
+  .cta{
+    border:none;border-radius:12px;padding:16px;
+    font-size:16px;font-weight:700;font-family:'Inter',sans-serif;
+    cursor:pointer;width:100%;
+    background:linear-gradient(135deg,#3b82f6,#1d4ed8);
+    color:#fff;
+    box-shadow:0 4px 16px rgba(59,130,246,.35);
+    transition:transform .08s,box-shadow .08s;
+  }
+  .cta:active{transform:scale(.985);box-shadow:0 2px 8px rgba(59,130,246,.25);}
+  /* cashout state — green */
+  .cta.cashout{
+    background:linear-gradient(135deg,#22c55e,#16a34a);
+    box-shadow:0 4px 16px rgba(34,197,94,.35);
+    color:#fff;
+  }
+  .cta:disabled{
+    background:#21262d;color:#4b5563;
+    box-shadow:none;cursor:not-allowed;opacity:.7;
+  }
+  .cta:disabled:active{transform:none;}
+
+  /* player count + pot row */
+  .metarow{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:2px 2px 0;font-size:13px;color:#8b949e;
+  }
+  .metarow .players{display:flex;align-items:center;gap:5px;}
+  .metarow .pot{font-family:'JetBrains Mono',monospace;color:#c9d1d9;font-weight:600;}
+
+  /* ── toast ── */
+  .toast{
+    position:fixed;top:70px;left:50%;
+    transform:translateX(-50%) translateY(-12px);
+    background:rgba(248,113,113,.95);color:#fff;
+    padding:9px 18px;border-radius:10px;
+    font-size:13px;font-weight:600;
+    opacity:0;pointer-events:none;
+    transition:opacity .2s,transform .2s;z-index:99;white-space:nowrap;
+  }
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+
+  /* ── bottom nav ── */
+  .nav{
+    position:fixed;bottom:10px;left:50%;transform:translateX(-50%);
+    width:calc(100% - 28px);max-width:452px;
+    background:rgba(22,27,34,.96);backdrop-filter:blur(14px);
+    border:1px solid #21262d;border-radius:18px;
+    display:flex;justify-content:space-around;padding:10px 4px 8px;
+  }
+  .navitem{
+    display:flex;flex-direction:column;align-items:center;gap:4px;
+    color:#4b5563;font-size:10px;font-weight:600;cursor:pointer;
+    border:none;background:none;padding:0 6px;
+    transition:color .15s;
+  }
+  .navitem.active{color:#3b82f6;}
+  .navitem svg{width:20px;height:20px;}
+</style>
+</head>
+<body>
+<div class="app">
+
+  <div class="topbar">
+    <button class="back" id="backBtn">
+      <svg viewBox="0 0 8 14"><polyline points="7,1 1,7 7,13"/></svg>
+      Back
+    </button>
+    <div class="titleblock"><h1>Rollers Crash</h1></div>
+    <div class="more">···</div>
+  </div>
+
+  <div class="idrow">
+    <div class="brand">ROLLERS</div>
+    <div class="wallet">
+      <div class="balance-pill">
+        <div class="bal-icon">$</div>
+        <span id="balanceDisplay">0.00</span>
+      </div>
+      <div class="avatar" id="avatarEl"><span id="avatarInitial">?</span></div>
+    </div>
+  </div>
+
+  <div class="history" id="historyRow"></div>
+
+  <div class="panel">
+    <div class="graph-wrap">
+      <canvas id="curveCanvas"></canvas>
+      <div class="multi-readout">
+        <div class="x" id="multiReadout">1.00x</div>
+        <div class="status" id="statusReadout">Loading…</div>
+      </div>
+      <div class="countdown-ring" id="countdownRing" style="display:none">
+        ⏱ <span id="countdownVal">7</span>s
+      </div>
+      <div class="result-flash" id="resultFlash">
+        <div class="rf-amount" id="rfAmount"></div>
+        <div class="rf-sub" id="rfSub"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="betpanel">
+    <div class="field">
+      <input id="betInput" type="number" value="0.10" step="0.10" min="0.10" inputmode="decimal">
+      <div class="field-actions">
+        <div class="coin-btn">$</div>
+        <button class="pill-btn" id="halfBtn">1/2</button>
+        <button class="pill-btn" id="doubleBtn">x2</button>
+      </div>
+    </div>
+    <div class="field">
+      <input id="cashoutInput" type="number" placeholder="Cashout At" step="0.10" min="1.10" inputmode="decimal">
+      <div class="stepper">
+        <button id="cashDown">▼</button>
+        <button id="cashUp">▲</button>
+      </div>
+    </div>
+    <button class="cta" id="ctaBtn" disabled>Loading…</button>
+    <div class="metarow">
+      <div class="players">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+        <span id="playerCount">0</span>
+      </div>
+      <div class="pot" id="potTotal">$0.00</div>
+    </div>
+  </div>
+
+</div>
+
+<div class="toast" id="toast"></div>
+
+<div class="nav">
+  <button class="navitem" id="navMenu">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    Menu
+  </button>
+  <button class="navitem" id="navSearch">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+    Search
+  </button>
+  <button class="navitem active" id="navGames">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="10" rx="3"/><path d="M8 12h2M17 11v2M15 12h.01"/></svg>
+    Games
+  </button>
+  <button class="navitem" id="navWheel">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg>
+    Wheel
+  </button>
+  <button class="navitem" id="navChat">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+    Chat
+  </button>
+</div>
+
+<script>
+/* ═══════════════════════════════════════════════════
+   ROLLERS CRASH — frontend
+   ═══════════════════════════════════════════════════ */
+
+const tg = window.Telegram && window.Telegram.WebApp;
+if (tg) { tg.ready(); tg.expand(); }
+
+// ── user id ──────────────────────────────────────────
+let USER_ID = '';
+if (tg && tg.initDataUnsafe && tg.initDataUnsafe.user)
+  USER_ID = String(tg.initDataUnsafe.user.id);
+if (!USER_ID) {
+  const parts = location.pathname.split('/').filter(Boolean);
+  const last  = parts[parts.length - 1];
+  if (/^\d+$/.test(last)) USER_ID = last;
+}
+if (!USER_ID)
+  USER_ID = new URLSearchParams(location.search).get('uid') || '';
+
+const BASE = location.origin;
+
+// ── dom ───────────────────────────────────────────────
+const balanceDisplay = document.getElementById('balanceDisplay');
+const avatarEl       = document.getElementById('avatarEl');
+const avatarInitial  = document.getElementById('avatarInitial');
+const historyRow     = document.getElementById('historyRow');
+const canvas         = document.getElementById('curveCanvas');
+const ctx2d          = canvas.getContext('2d');
+const multiEl        = document.getElementById('multiReadout');
+const statusEl       = document.getElementById('statusReadout');
+const countdownRing  = document.getElementById('countdownRing');
+const countdownVal   = document.getElementById('countdownVal');
+const betInput       = document.getElementById('betInput');
+const cashoutInput   = document.getElementById('cashoutInput');
+const ctaBtn         = document.getElementById('ctaBtn');
+const playerCount    = document.getElementById('playerCount');
+const potTotal       = document.getElementById('potTotal');
+const resultFlash    = document.getElementById('resultFlash');
+const rfAmount       = document.getElementById('rfAmount');
+const rfSub          = document.getElementById('rfSub');
+const toastEl        = document.getElementById('toast');
+
+// ── state ─────────────────────────────────────────────
+let localBalance = 0;
+let phase        = 'betting';
+let multiplier   = 1.00;
+let betPlaced    = false;
+let cashedOut    = false;
+let myBetAmount  = 0;
+let rafId        = null;
+let lastRoundId  = -1;
+let flyOrigin    = null;
+let prevPhase    = '';
+let pollInterval = null;
+
+// ── canvas ────────────────────────────────────────────
+function resizeCanvas() {
+  const rect = canvas.parentElement.getBoundingClientRect();
+  canvas.width  = rect.width  * devicePixelRatio;
+  canvas.height = rect.height * devicePixelRatio;
+  canvas.style.width  = rect.width  + 'px';
+  canvas.style.height = rect.height + 'px';
+  ctx2d.setTransform(devicePixelRatio, 0, 0, devicePixelRatio, 0, 0);
+}
+window.addEventListener('resize', resizeCanvas);
+resizeCanvas();
+
+// ── multiplier formula (matches server) ───────────────
+function localMult(elapsedMs) {
+  return Math.pow(1.0022, elapsedMs / 10);
+}
+function invertMult(mult) {
+  if (mult <= 1) return 0;
+  return Math.log(mult) / Math.log(1.0022) * 10;
+}
+
+// ── draw curve ────────────────────────────────────────
+function drawCurve(multi, crashed) {
+  const w = canvas.clientWidth, h = canvas.clientHeight;
+  ctx2d.clearRect(0, 0, w, h);
+
+  // vertical grid lines only (matches reference)
+  ctx2d.strokeStyle = 'rgba(255,255,255,0.04)';
+  ctx2d.lineWidth = 1;
+  for (let i = 1; i < 7; i++) {
+    const x = (w / 7) * i;
+    ctx2d.beginPath(); ctx2d.moveTo(x, 0); ctx2d.lineTo(x, h); ctx2d.stroke();
+  }
+
+  const MAX_REACH = 0.85;
+  const t = MAX_REACH * (1 - 1 / (1 + (multi - 1) / 2.8));
+  const pts = 140;
+
+  // curve path
+  ctx2d.beginPath();
+  for (let i = 0; i <= pts; i++) {
+    const p = (i / pts) * t;
+    const x = p * w;
+    const y = h - Math.pow(p / MAX_REACH, 0.50) * h * 0.88 - h * 0.04;
+    i === 0 ? ctx2d.moveTo(x, h - 4) : ctx2d.lineTo(x, y);
+  }
+
+  // stroke
+  if (crashed) {
+    ctx2d.strokeStyle = '#f87171';
+  } else {
+    const g = ctx2d.createLinearGradient(0, h, t * w, 0);
+    g.addColorStop(0, '#16a34a');
+    g.addColorStop(1, '#4ade80');
+    ctx2d.strokeStyle = g;
+  }
+  ctx2d.lineWidth = 2.5;
+  ctx2d.lineJoin = 'round';
+  ctx2d.lineCap  = 'round';
+  ctx2d.stroke();
+
+  // fill under curve
+  const endX = t * w;
+  const endY = h - Math.pow(t / MAX_REACH, 0.50) * h * 0.88 - h * 0.04;
+  ctx2d.lineTo(endX, h); ctx2d.lineTo(0, h); ctx2d.closePath();
+  ctx2d.fillStyle = crashed
+    ? 'rgba(248,113,113,0.08)'
+    : 'rgba(74,222,128,0.07)';
+  ctx2d.fill();
+
+  // tip glow
+  const glow = ctx2d.createRadialGradient(endX, endY, 0, endX, endY, 18);
+  glow.addColorStop(0, crashed ? 'rgba(248,113,113,.9)' : 'rgba(74,222,128,.9)');
+  glow.addColorStop(1, 'rgba(0,0,0,0)');
+  ctx2d.fillStyle = glow;
+  ctx2d.beginPath(); ctx2d.arc(endX, endY, 18, 0, Math.PI * 2); ctx2d.fill();
+  // white dot
+  ctx2d.fillStyle = '#fff';
+  ctx2d.beginPath(); ctx2d.arc(endX, endY, 5, 0, Math.PI * 2); ctx2d.fill();
+}
+
+// ── 60fps animation loop ──────────────────────────────
+function animTick() {
+  if (phase === 'flying' && flyOrigin !== null) {
+    const m = Math.max(1.00, localMult(performance.now() - flyOrigin));
+    multiplier = m;
+    multiEl.textContent = m.toFixed(2) + 'x';
+    if (betPlaced && !cashedOut) {
+      ctaBtn.textContent = `💰 Cash Out @ ${m.toFixed(2)}x`;
+    }
+    drawCurve(m, false);
+  }
+  rafId = requestAnimationFrame(animTick);
+}
+rafId = requestAnimationFrame(animTick);
+
+// ── history chips ─────────────────────────────────────
+function renderHistory(hist) {
+  historyRow.innerHTML = (hist || []).slice(-10).map(v => {
+    const cls = v <= 2 ? 'bust' : 'win';
+    return `<div class="chip ${cls}">${v.toFixed(2)}x</div>`;
+  }).join('');
+  historyRow.scrollLeft = 9999;
+}
+
+// ── toast ─────────────────────────────────────────────
+let toastTimer = null;
+function showToast(msg, dur = 2500) {
+  toastEl.textContent = msg;
+  toastEl.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toastEl.classList.remove('show'), dur);
+}
+
+// ── result flash ──────────────────────────────────────
+function showFlash(type, amount, sub) {
+  rfAmount.textContent = amount;
+  rfAmount.className = 'rf-amount ' + type;
+  rfSub.textContent = sub;
+  resultFlash.classList.add('show');
+  clearTimeout(resultFlash._t);
+  resultFlash._t = setTimeout(() => resultFlash.classList.remove('show'), 2200);
+}
+
+// ── CTA button state ──────────────────────────────────
+function updateCTA() {
+  ctaBtn.classList.remove('cashout');
+  if (phase === 'betting') {
+    if (betPlaced) {
+      ctaBtn.disabled = true;
+      ctaBtn.textContent = '✅ Bet Placed — Waiting…';
+    } else {
+      ctaBtn.disabled = false;
+      ctaBtn.textContent = 'Bet (next round)';
+    }
+  } else if (phase === 'flying') {
+    if (betPlaced && !cashedOut) {
+      ctaBtn.disabled = false;
+      ctaBtn.classList.add('cashout');
+      ctaBtn.textContent = `💰 Cash Out @ ${multiplier.toFixed(2)}x`;
+    } else if (cashedOut) {
+      ctaBtn.disabled = true;
+      ctaBtn.textContent = '✅ Cashed Out';
+    } else {
+      ctaBtn.disabled = true;
+      ctaBtn.textContent = 'Round in Progress';
+    }
+  } else {
+    ctaBtn.disabled = true;
+    ctaBtn.textContent = 'Round Over';
+  }
+}
+
+// ── avatar helper ─────────────────────────────────────
+function setAvatar(photoUrl, displayName) {
+  const initial = (displayName || '?')[0].toUpperCase();
+  if (photoUrl) {
+    avatarEl.innerHTML = `<img src="${photoUrl}" alt="av" onerror="this.parentNode.innerHTML='<span>${initial}</span>'">`;
+  } else {
+    avatarEl.innerHTML = `<span>${initial}</span>`;
+  }
+}
+
+// ── register + load profile ────────────────────────────
+// Sends Telegram user data so server stores photo_url, username, etc.
+// into casino_data.json (same file the bot uses). Returns live balance.
+async function loadProfile() {
+  if (!USER_ID) { balanceDisplay.textContent = '0.00'; return; }
+  try {
+    const tgUser = (tg && tg.initDataUnsafe && tg.initDataUnsafe.user) || {};
+    const r = await fetch(`${BASE}/crash-api/register`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        user_id:    USER_ID,
+        username:   tgUser.username   || '',
+        first_name: tgUser.first_name || '',
+        last_name:  tgUser.last_name  || '',
+        photo_url:  tgUser.photo_url  || '',
+      }),
+    });
+    const d = await r.json();
+    if (d.ok) {
+      localBalance = d.balance || 0;
+      balanceDisplay.textContent = localBalance.toFixed(2);
+      setAvatar(d.photo_url, d.display_name);
+    }
+  } catch(e) {
+    // fallback to plain profile fetch
+    try {
+      const r2 = await fetch(`${BASE}/crash-api/profile/${USER_ID}`);
+      const d2 = await r2.json();
+      localBalance = d2.balance || 0;
+      balanceDisplay.textContent = localBalance.toFixed(2);
+      setAvatar(d2.photo_url, d2.display_name);
+    } catch(_) { balanceDisplay.textContent = '0.00'; }
+  }
+}
+
+// ── poll server ───────────────────────────────────────
+async function pollState() {
+  try {
+    const r = await fetch(`${BASE}/crash-api/state`);
+    const s = await r.json();
+
+    const newPhase = s.phase;
+    const newMult  = s.multiplier || 1.00;
+    const bets     = s.bets || {};
+    const hist     = s.history || [];
+    const roundId  = s.round_id || 0;
+
+    // new round — always reset
+    if (roundId !== lastRoundId && newPhase === 'betting') {
+      lastRoundId = roundId;
+      betPlaced   = false;
+      cashedOut   = false;
+      myBetAmount = 0;
+      flyOrigin   = null;
+      resultFlash.classList.remove('show');
+    }
+
+    // player count + pot
+    const activeBets = Object.values(bets).filter(b => !b._pending);
+    playerCount.textContent = activeBets.length;
+    const pot = activeBets.reduce((a, b) => a + (b.amount || 0), 0);
+    potTotal.textContent = '$' + pot.toFixed(2);
+
+    // my bet from server
+    if (USER_ID && bets[USER_ID] && !bets[USER_ID]._pending) {
+      const myBet = bets[USER_ID];
+      // restore bet if page loaded mid-round
+      if (!betPlaced && !myBet.cashedout && !myBet.lost) {
+        betPlaced   = true;
+        myBetAmount = myBet.amount || 0;
+        localBalance = Math.max(0, localBalance - myBetAmount);
+        balanceDisplay.textContent = localBalance.toFixed(2);
+      }
+      // auto-cashout detected
+      if (myBet.cashedout && !cashedOut) {
+        cashedOut = true;
+        const winnings = myBet.amount * (myBet.cashout_mult || 1);
+        const profit   = winnings - myBetAmount;
+        showFlash('win', `+$${profit.toFixed(2)}`,
+          `Auto cashed out @ ${(myBet.cashout_mult||1).toFixed(2)}x`);
+        showToast(`🏆 Auto cashed out @ ${(myBet.cashout_mult||1).toFixed(2)}x!`, 2000);
+        loadProfile();
+      }
+    }
+
+    const phaseChanged = newPhase !== prevPhase;
+    phase = newPhase;
+    renderHistory(hist);
+
+    if (newPhase === 'betting') {
+      flyOrigin = null;
+      const cd = Math.ceil(s.countdown || 0);
+      countdownRing.style.display = 'flex';
+      countdownVal.textContent = cd;
+      multiEl.textContent = '1.00x';
+      multiEl.className   = 'x';
+      statusEl.textContent = `Next round in ${cd}s`;
+      drawCurve(1, false);
+
+    } else if (newPhase === 'flying') {
+      countdownRing.style.display = 'none';
+      multiEl.className = 'x';
+      statusEl.textContent = '';
+      if (flyOrigin === null) {
+        flyOrigin = performance.now() - invertMult(newMult);
+      } else {
+        // drift correction
+        const drift = localMult(performance.now() - flyOrigin) - newMult;
+        if (Math.abs(invertMult(Math.abs(drift))) > 60) {
+          flyOrigin = performance.now() - invertMult(newMult);
+        }
+      }
+
+    } else if (newPhase === 'crashed') {
+      flyOrigin = null;
+      countdownRing.style.display = 'none';
+      multiplier = newMult;
+      multiEl.textContent = newMult.toFixed(2) + 'x';
+      multiEl.className   = 'x crashed';
+      statusEl.textContent = 'CRASHED';
+      drawCurve(newMult, true);
+      if (betPlaced && !cashedOut) {
+        showFlash('loss', `-$${myBetAmount.toFixed(2)}`,
+          `Crashed @ ${newMult.toFixed(2)}x`);
+        cashedOut = true;
+        loadProfile();
+      }
+    }
+
+    if (phaseChanged) { prevPhase = newPhase; updateCTA(); }
+
+  } catch(e) {
+    statusEl.textContent = 'Connecting…';
+  }
+}
+
+// ── place bet ─────────────────────────────────────────
+async function placeBet() {
+  if (!USER_ID) { showToast('⚠️ Cannot identify user'); return; }
+  const amt = parseFloat(betInput.value);
+  if (!amt || amt < 0.10) { showToast('Minimum bet is $0.10'); return; }
+  if (amt > localBalance)  { showToast('Insufficient balance'); return; }
+
+  const autoCo = parseFloat(cashoutInput.value) || null;
+  ctaBtn.disabled = true;
+  ctaBtn.textContent = 'Placing…';
+
+  try {
+    const r = await fetch(`${BASE}/crash-api/bet`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ user_id: USER_ID, amount: amt, auto_cashout: autoCo })
+    });
+    const d = await r.json();
+    if (d.ok) {
+      betPlaced   = true;
+      myBetAmount = amt;
+      localBalance -= amt;
+      balanceDisplay.textContent = localBalance.toFixed(2);
+      showToast('✅ Bet placed!', 1500);
+      updateCTA();
+    } else {
+      showToast('❌ ' + (d.error || 'Bet failed'));
+      updateCTA();
+    }
+  } catch(e) {
+    showToast('❌ Network error');
+    updateCTA();
+  }
+}
+
+// ── cash out ──────────────────────────────────────────
+async function doCashout() {
+  if (!USER_ID) return;
+  ctaBtn.disabled = true;
+  ctaBtn.textContent = 'Cashing out…';
+  try {
+    const r = await fetch(`${BASE}/crash-api/cashout`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ user_id: USER_ID })
+    });
+    const d = await r.json();
+    if (d.ok) {
+      cashedOut = true;
+      const profit = (d.winnings || 0) - myBetAmount;
+      localBalance += (d.winnings || 0);
+      balanceDisplay.textContent = localBalance.toFixed(2);
+      showFlash('win', `+$${profit.toFixed(2)}`,
+        `Cashed out @ ${(d.multiplier||1).toFixed(2)}x`);
+      showToast(`🏆 Cashed out @ ${(d.multiplier||1).toFixed(2)}x!`, 2000);
+      updateCTA();
+    } else {
+      showToast('❌ ' + (d.error || 'Cashout failed'));
+      updateCTA();
+    }
+  } catch(e) {
+    showToast('❌ Network error');
+    updateCTA();
+  }
+}
+
+// ── events ────────────────────────────────────────────
+ctaBtn.addEventListener('click', () => {
+  if (phase === 'betting' && !betPlaced) placeBet();
+  else if (phase === 'flying' && betPlaced && !cashedOut) doCashout();
+});
+
+document.getElementById('halfBtn').addEventListener('click', () => {
+  betInput.value = Math.max(0.10, parseFloat(betInput.value || 0.10) / 2).toFixed(2);
+});
+document.getElementById('doubleBtn').addEventListener('click', () => {
+  betInput.value = Math.min(localBalance, parseFloat(betInput.value || 0.10) * 2).toFixed(2);
+});
+document.getElementById('cashUp').addEventListener('click', () => {
+  cashoutInput.value = ((parseFloat(cashoutInput.value) || 1.10) + 0.10).toFixed(2);
+});
+document.getElementById('cashDown').addEventListener('click', () => {
+  cashoutInput.value = Math.max(1.10, (parseFloat(cashoutInput.value) || 1.10) - 0.10).toFixed(2);
+});
+
+document.getElementById('backBtn').addEventListener('click', () => {
+  if (tg) tg.close(); else history.back();
+});
+document.getElementById('navChat').addEventListener('click', () => {
+  window.open('https://t.me/rollerscasino', '_blank');
+});
+document.getElementById('navMenu').addEventListener('click',   () => { if (tg) tg.close(); else history.back(); });
+document.getElementById('navSearch').addEventListener('click', () => { if (tg) tg.close(); else history.back(); });
+document.getElementById('navGames').addEventListener('click',  () => { /* already here */ });
+document.getElementById('navWheel').addEventListener('click',  () => { if (tg) tg.close(); else history.back(); });
+
+// ── boot ──────────────────────────────────────────────
+loadProfile();
+pollState();
+pollInterval = setInterval(pollState, 500);
+</script>
+</body>
+</html>
