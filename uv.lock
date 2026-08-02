@@ -637,6 +637,12 @@ wheels = [
 ]
 
 [[package]]
+name = "lottie"
+version = "0.7.2"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/fb/34/a6f7bc3dee2887dad09d7583b2816a6918bc1b00777bd20c1feca2a453b5/lottie-0.7.2.tar.gz", hash = "sha256:85304ac152cd042c9fe98a527b5d136a31c6fe2aacd859ce1c58189bb946d127", size = 172091, upload-time = "2025-05-01T08:47:08.101Z" }
+
+[[package]]
 name = "markupsafe"
 version = "3.0.3"
 source = { registry = "https://pypi.org/simple" }
@@ -1005,6 +1011,7 @@ dependencies = [
     { name = "cryptography" },
     { name = "flask" },
     { name = "loguru" },
+    { name = "lottie" },
     { name = "pillow" },
     { name = "pyotp" },
     { name = "python-dateutil" },
@@ -1023,6 +1030,7 @@ requires-dist = [
     { name = "cryptography", specifier = "==49.0.0" },
     { name = "flask", specifier = "==3.1.3" },
     { name = "loguru", specifier = "==0.7.3" },
+    { name = "lottie", specifier = ">=0.7.2" },
     { name = "pillow", specifier = "==12.3.0" },
     { name = "pyotp", specifier = "==2.9.0" },
     { name = "python-dateutil", specifier = "==2.9.0.post0" },
