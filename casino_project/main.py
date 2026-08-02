@@ -7022,6 +7022,7 @@ CUSTOM_EMOJI_PACKS = [
     "Cryptocoins_kotletovv",
     "CryptoIcons",                 # 200 official crypto coin logos (Crypto Logos @Capico_Bot)
     "arshystickers_by_fStikBot",
+    "rollerscasinoanim1_by_CheakLeaksBot",  # Rollers casino UI + slot animations
     "rollersbyyarshhy_by_fStikBot",  # playing-card custom emoji for blackjack
     "WelvurEmoji",                 # contains an animated 🎲 dice we want to use
     "TONEmoji",                    # contains an animated wallet for /bal screens
@@ -7240,6 +7241,28 @@ async def _load_custom_emoji_pack(bot) -> None:
     CUSTOM_EMOJI_MAP["🌎"] = "6303320069766126976"
     # 🤪 deposit button emoji (turklira pack, user-specified)
     CUSTOM_EMOJI_MAP["🤪"] = "6305554908753959942"
+    # Exact custom-emoji IDs from rollerscasinoanim1_by_CheakLeaksBot.
+    # This is applied last because several other packs reuse the same Unicode
+    # fallback characters (especially 🎰, 💎, 🪙, 🏆, and 🔥).
+    CUSTOM_EMOJI_MAP.update({
+        "🎰": "6244451882207553429",
+        "7️⃣": "6244578038281936698",
+        "💎": "6244418828139241731",
+        "🪙": "6247037409570069835",
+        "🏆": "6244551138901764455",
+        "💸": "6246612448325935866",
+        "🔄": "6244260081853014147",
+        "📥": "6247012580364132581",
+        "📤": "6244781572487127862",
+        "⬆️": "6244710842965700289",
+        "❌": "6246544128281157115",
+        "✅": "6244411908946927996",
+        "💲": "6246797995208089079",
+        "⚠️": "6244348201697026449",
+        "🔥": "6246636079235996554",
+        "🎉": "6244266829246636057",
+        "⭐": "6244344593924497541",
+    })
     # If we couldn't find a 🪙 sticker, fall back to the first Cryptocoins sticker.
     if not CRYPTOCOINS_DEFAULT_ID and CRYPTOCOINS_STICKERS:
         CRYPTOCOINS_DEFAULT_ID = CRYPTOCOINS_STICKERS[0]
@@ -35222,7 +35245,9 @@ async def slots_command(update: Update, context: ContextTypes.DEFAULT_TYPE) -> N
 # ─────────────────────────────────────────────────────────────────────────────
 # Emoji Slots — the chat-friendly three-reel game shown in the Rollers reference
 # ─────────────────────────────────────────────────────────────────────────────
-EMOJI_SLOTS_SYMBOLS = ("7️⃣", "🍸", "🍋", "🍇")
+# These are the symbols available in the linked Rollers casino animation pack.
+# The premium-emoji interceptor converts them to their animated custom IDs.
+EMOJI_SLOTS_SYMBOLS = ("7️⃣", "🎰", "💎", "🪙")
 EMOJI_SLOTS_MIN_BET = 1.0
 EMOJI_SLOTS_QUICK_BETS = (1.0, 5.0, 10.0, 25.0, 50.0)
 
@@ -35276,14 +35301,14 @@ def _emoji_slots_rules_text(user_id: str, user_currency: str) -> str:
     return (
         "🎰 <b>EMOJI SLOTS</b>\n\n"
         "7️⃣ 7️⃣ 7️⃣ — <b>20.0x</b>\n"
-        "🍸 🍸 🍸 — <b>6.0x</b>\n"
-        "🍋 🍋 🍋 — <b>6.0x</b>\n"
-        "🍇 🍇 🍇 — <b>6.0x</b>\n"
+        "🎰 🎰 🎰 — <b>6.0x</b>\n"
+        "💎 💎 💎 — <b>6.0x</b>\n"
+        "🪙 🪙 🪙 — <b>6.0x</b>\n"
         "7️⃣ 7️⃣ ❔ — <b>1.5x</b>\n"
         "❔ 7️⃣ 7️⃣ — <b>1.0x</b>\n"
-        "🍸 🍸 ❔ — <b>0.5x</b>\n"
-        "🍋 🍋 ❔ — <b>0.5x</b>\n"
-        "🍇 🍇 ❔ — <b>0.5x</b>\n\n"
+        "🎰 🎰 ❔ — <b>0.5x</b>\n"
+        "💎 💎 ❔ — <b>0.5x</b>\n"
+        "🪙 🪙 ❔ — <b>0.5x</b>\n\n"
         "❔ <i>represents any symbol.</i>\n\n"
         f"⬆️ Choose a bet or enter <code>/emojislot amount</code>\n"
         f"Minimum bet — <b>{format_balance_in_currency(EMOJI_SLOTS_MIN_BET, user_currency)}</b>\n\n"

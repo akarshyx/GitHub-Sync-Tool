@@ -1,2 +1,3 @@
 - [Casino language preference](casino-language-preference.md) — language is stored independently from currency and must be rehydrated into the translator after every restart.
 - [Casino Python runtime](casino-python-runtime.md) — this bot needs its declared modern Telegram library version on Python 3.13; older pins fail during Application creation.
+- [Rollers emoji pack](rollers-emoji-pack.md) — duplicate Unicode labels in the custom pack require explicit IDs for consistent slot artwork.
